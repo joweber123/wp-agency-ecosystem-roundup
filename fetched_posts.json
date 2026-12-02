@@ -1,5 +1,61 @@
 [
   {
+    "title": "Silo Author Hugh Howey on Building Worlds at the Edge of Civilization",
+    "link": "https://wordpress.com/blog/2026/12/01/hugh-howey/",
+    "pubDate": "Tue, 01 Dec 2026 19:16:47 GMT",
+    "blog_name": "WordPress.com",
+    "image_url": "https://en-blog.files.wordpress.com/2026/12/silo-author-hugh-howey-on-building-worlds-at-the-edge-of-civilization.png",
+    "summary": "From the yachts that inspired Wool to the writing app he built himself, Hugh Howey explains why he keeps doing things his own way."
+  },
+  {
+    "title": "WooCommerce 11.4: What\u2019s coming for developers",
+    "link": "https://developer.woocommerce.com/2026/12/01/woocommerce-11-4-pre-release/",
+    "pubDate": "Tue, 01 Dec 2026 19:03:22 GMT",
+    "blog_name": "WooCommerce Developer",
+    "image_url": "https://developer.woocommerce.com/wp-content/uploads/sites/2/2026/11/woo-11-4-product-filters-editor.png",
+    "summary": "WooCommerce 11.4 is coming soon with new AI readiness features and storefront improvements. Review the highlights, test the beta, and share feedback before the final release. The post WooCommerce..."
+  },
+  {
+    "title": "MPN support in WooCommerce 11.4",
+    "link": "https://developer.woocommerce.com/2026/12/01/mpn-in-woocommerce-11-4/",
+    "pubDate": "Tue, 01 Dec 2026 18:23:22 GMT",
+    "blog_name": "WooCommerce Developer",
+    "image_url": "https://placehold.co/800x400/cccccc/666666?text=No+Image",
+    "summary": "WooCommerce 11.4 adds native MPN support; developers should update integrations, fields, metadata handling, structured data, migrations, and compatibility testing before upgrading. The post MPN..."
+  },
+  {
+    "title": "Is your clients\u2019 checkout holiday-ready?",
+    "link": "https://automattic.com/for-agencies/blog/paypal-payments-for-woocommerce/",
+    "pubDate": "Tue, 01 Dec 2026 17:13:34 GMT",
+    "blog_name": "Automattic for Agencies",
+    "image_url": "https://automattic.com/wp-content/uploads/2026/12/woo-hero-4.webp",
+    "summary": "Holiday shoppers are already buying, and checkout is where those carts are won or lost. Here's a quick checklist to confirm your clients are on the latest PayPal Payments for WooCommerce with Pay..."
+  },
+  {
+    "title": "WordPress 7.2 Release Candidate 4",
+    "link": "https://wordpress.org/news/2026/12/wordpress-7-2-release-candidate-4/",
+    "pubDate": "Tue, 01 Dec 2026 15:32:06 GMT",
+    "blog_name": "WordPress.org News",
+    "image_url": "https://placehold.co/800x400/cccccc/666666?text=No+Image",
+    "summary": "This version of the WordPress software is still under development. Please do not install, run, or test this version of WordPress on production or mission-critical websites. Instead, it\u2019s recommended..."
+  },
+  {
+    "title": "Your Black Friday campaign worked. Why aren\u2019t customers buying?",
+    "link": "https://kinsta.com/blog/your-black-friday-campaign/",
+    "pubDate": "Tue, 01 Dec 2026 13:15:44 GMT",
+    "blog_name": "Kinsta",
+    "image_url": "https://kinsta.com/wp-content/uploads/2026/12/your-black-friday-campaign-worked-so-why-arent-customers-buying.png",
+    "summary": "Featured image for Your Black Friday campaign worked. Why aren\u2019t customers buying?"
+  },
+  {
+    "title": "November Product Update: Pressable on Zapier, Edge Rules, and Faster Cache Warming",
+    "link": "https://pressable.com/blog/november-product-update-pressable-on-zapier-edge-rules-and-faster-cache-warming/",
+    "pubDate": "Mon, 30 Nov 2026 19:16:59 GMT",
+    "blog_name": "Pressable",
+    "image_url": "https://placehold.co/800x400/cccccc/666666?text=No+Image",
+    "summary": "November brought four updates to MyPressable: a Zapier integration that connects your hosting to the other apps you use, Edge Rules for managing traffic before it reaches WordPress, self-serve Cache..."
+  },
+  {
     "title": "What you need to know before choosing a payment gateway",
     "link": "https://woocommerce.com/posts/how-to-choose-payment-gateway/",
     "pubDate": "Fri, 27 Nov 2026 17:12:57 GMT",
@@ -8,12 +64,12 @@
     "summary": "Learn how to choose a payment gateway for your ecommerce store by comparing processing fees, payment methods, payout timelines, and everyday management tools."
   },
   {
-    "title": "Black Friday: Save 25% and Build a Site That Grows With You",
+    "title": "Build a Site That Grows With You",
     "link": "https://wordpress.com/blog/2026/11/27/black-friday-2026/",
     "pubDate": "Fri, 27 Nov 2026 07:30:00 GMT",
     "blog_name": "WordPress.com",
-    "image_url": "https://en-blog.files.wordpress.com/2026/11/black-friday-save-25-and-build-a-site-that-grows-with-you.jpg",
-    "summary": "Give your next big idea a home. Save 25% on WordPress.com plans and discover new ways to build, manage, and grow your website."
+    "image_url": "https://en-blog.files.wordpress.com/2026/10/10-black-friday-ideas-for-small-businesses-that-go-beyond-discounts.png",
+    "summary": "Give your next big idea a home. Discover new ways to build, manage, and grow your website."
   },
   {
     "title": "Next.js 15 Support Ends Soon: Your Guide to Moving to v16 Without a Headache",
@@ -136,14 +192,6 @@
     "summary": "Join us for a live panel on how AI is changing fraud and security for WooCommerce stores, from card testing and account takeovers to AI-assisted defense. The post Fighting Fraud and Improving..."
   },
   {
-    "title": "Who controls your site? Securing AI agent access in WordPress",
-    "link": "https://kinsta.com/blog/control-ai-agent-access-in-wordpress/",
-    "pubDate": "Thu, 19 Nov 2026 13:30:37 GMT",
-    "blog_name": "Kinsta",
-    "image_url": "https://kinsta.com/wp-content/uploads/2026/11/who-controls-your-site-securing-ai-agent-access-in-weordpress.png",
-    "summary": "Featured image for Who controls your site? Securing AI agent access in WordPress"
-  },
-  {
     "title": "Your Site Admin, Automated: 5 Scheduled Tasks to Try With ChatGPT or Claude",
     "link": "https://wordpress.com/blog/2026/11/19/ai-scheduled-tasks/",
     "pubDate": "Thu, 19 Nov 2026 02:15:00 GMT",
@@ -204,7 +252,7 @@
     "link": "https://automattic.com/for-agencies/blog/wordpress-com-multiple-ssh-keys/",
     "pubDate": "Wed, 18 Nov 2026 13:36:42 GMT",
     "blog_name": "Automattic for Agencies",
-    "image_url": "https://1.gravatar.com/avatar/aabd08d058a90e86409adb6128672844d9f8a4f805f998483d9187f5e24a569f?s=96&d=https%3A%2F%2F1.gravatar.com%2Favatar%2Fad516503a11cd5ca435acc9bb6523536%3Fs%3D96",
+    "image_url": "https://automattic.com/wp-content/uploads/2026/11/understanding-your-wordpress-agent-usage_header_2350x1480-4.webp",
     "summary": "WordPress.com now lets you give each person, pipeline, and AI agent its own SSH key, so you can revoke one without touching anyone else\u2019s access."
   },
   {
@@ -360,14 +408,6 @@
     "summary": "Learn about Agentic Fleet Management, our way to see, operate, and govern many sites as one system."
   },
   {
-    "title": "WordPress.com Education\u2019s First Government Agreement Started With a Teacher",
-    "link": "https://wordpress.com/blog/2026/11/10/spain-education-agreement/",
-    "pubDate": "Tue, 10 Nov 2026 18:57:36 GMT",
-    "blog_name": "WordPress.com",
-    "image_url": "https://en-blog.files.wordpress.com/2026/11/wordpress.com-educations-first-government-agreement-started-with-a-teacher.png",
-    "summary": "A teacher\u2019s introduction in Toledo helped lead to WordPress.com Education\u2019s first agreement with a regional government. The plan can now be promoted across 40 vocational schools in Castilla-La..."
-  },
-  {
     "title": "WordPress 7.2 Beta 5",
     "link": "https://wordpress.org/news/2026/11/wordpress-7-2-beta-5/",
     "pubDate": "Tue, 10 Nov 2026 16:59:09 GMT",
@@ -390,14 +430,6 @@
     "blog_name": "WooCommerce",
     "image_url": "https://placehold.co/800x400/cccccc/666666?text=No+Image",
     "summary": "Why so many WooCommerce security updates? Well, we went looking. Here\u2019s what we found, what we changed, and what you can do now to take action."
-  },
-  {
-    "title": "WordPress Credits Welcomes More Than 50 Institutions",
-    "link": "https://wordpress.org/news/2026/11/wp-credits-reaches-50/",
-    "pubDate": "Mon, 09 Nov 2026 16:01:18 GMT",
-    "blog_name": "WordPress.org News",
-    "image_url": "https://i0.wp.com/wordpress.org/news/files/2026/10/Upside-down-lightbulb-sketches-in-notebook.png?resize=1024%2C576&ssl=1",
-    "summary": "More than 50 educational institutions have joined WordPress Credits, giving students worldwide a way to earn academic recognition for contributing to WordPress. The program had two participating..."
   },
   {
     "title": "Meet Spacefast, Everything Your Agents Need to Bring Your Ideas to Life",
@@ -534,13 +566,5 @@
     "blog_name": "WooCommerce",
     "image_url": "https://placehold.co/800x400/cccccc/666666?text=No+Image",
     "summary": "Too many discount codes eating away at your profits? Learn how to run sales without sacrificing your margins. Proven sales strategies you can use today!"
-  },
-  {
-    "title": "How to run a sale in WooCommerce",
-    "link": "https://woocommerce.com/posts/run-woocommerce-sale/",
-    "pubDate": "Sat, 31 Oct 2026 22:05:07 GMT",
-    "blog_name": "WooCommerce",
-    "image_url": "https://placehold.co/800x400/cccccc/666666?text=No+Image",
-    "summary": "Run a sale in WooCommerce: Set a discount on all products, specific categories, or select items. These are the tools you\u2019ll need."
   }
 ]

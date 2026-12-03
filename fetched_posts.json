@@ -1,5 +1,37 @@
 [
   {
+    "title": "Changes to block integration hook timing in WooCommerce 11.4",
+    "link": "https://developer.woocommerce.com/2026/12/03/block-integration-hook-timing-11-4/",
+    "pubDate": "Thu, 03 Dec 2026 08:06:06 GMT",
+    "blog_name": "WooCommerce Developer",
+    "image_url": "https://placehold.co/800x400/cccccc/666666?text=No+Image",
+    "summary": "WooCommerce 11.4 and 11.5 introduce performance optimizations around block initialization. Read the full advisory to see how this may affect integrations."
+  },
+  {
+    "title": "Automattic Acquires Miles\u2013a WordPress Design AI Agent",
+    "link": "https://automattic.com/2026/12/02/automattic-acquires-miles/",
+    "pubDate": "Wed, 02 Dec 2026 23:00:00 GMT",
+    "blog_name": "Automattic",
+    "image_url": "https://automattic.com/wp-content/uploads/2026/11/blog-header-1.png",
+    "summary": "AI-created websites are fast and exciting to launch. For those who need a more powerful solution, WordPress is still the most robust content management system for digital publishers. Automattic has..."
+  },
+  {
+    "title": "WordPress.com Changelog: New Block Editor Controls, Legacy Contact and Support From Your AI",
+    "link": "https://wordpress.com/blog/2026/12/02/changelog-legacy-contact-layouts/",
+    "pubDate": "Wed, 02 Dec 2026 21:56:08 GMT",
+    "blog_name": "WordPress.com",
+    "image_url": "https://en-blog.files.wordpress.com/2026/12/changelog-dec-1-blog-header403x.jpg",
+    "summary": "Legacy contacts, new layout controls, and WordPress.com support from your AI lead this round of updates."
+  },
+  {
+    "title": "Security fix for Square for WooCommerce: update to 5.5.4 or 5.4.4",
+    "link": "https://developer.woocommerce.com/2026/12/02/security-fix-square/",
+    "pubDate": "Wed, 02 Dec 2026 20:46:27 GMT",
+    "blog_name": "WooCommerce Developer",
+    "image_url": "https://placehold.co/800x400/cccccc/666666?text=No+Image",
+    "summary": "Update Square for WooCommerce to 5.5.4 or 5.4.4 for an important security fix."
+  },
+  {
     "title": "Silo Author Hugh Howey on Building Worlds at the Edge of Civilization",
     "link": "https://wordpress.com/blog/2026/12/01/hugh-howey/",
     "pubDate": "Tue, 01 Dec 2026 19:16:47 GMT",
@@ -13,7 +45,7 @@
     "pubDate": "Tue, 01 Dec 2026 19:03:22 GMT",
     "blog_name": "WooCommerce Developer",
     "image_url": "https://developer.woocommerce.com/wp-content/uploads/sites/2/2026/11/woo-11-4-product-filters-editor.png",
-    "summary": "WooCommerce 11.4 is coming soon with new AI readiness features and storefront improvements. Review the highlights, test the beta, and share feedback before the final release. The post WooCommerce..."
+    "summary": "WooCommerce 11.4 is coming soon with new AI readiness features and storefront improvements. Review the highlights, test the beta, and share feedback before the final release."
   },
   {
     "title": "MPN support in WooCommerce 11.4",
@@ -21,15 +53,7 @@
     "pubDate": "Tue, 01 Dec 2026 18:23:22 GMT",
     "blog_name": "WooCommerce Developer",
     "image_url": "https://placehold.co/800x400/cccccc/666666?text=No+Image",
-    "summary": "WooCommerce 11.4 adds native MPN support; developers should update integrations, fields, metadata handling, structured data, migrations, and compatibility testing before upgrading. The post MPN..."
-  },
-  {
-    "title": "Is your clients\u2019 checkout holiday-ready?",
-    "link": "https://automattic.com/for-agencies/blog/paypal-payments-for-woocommerce/",
-    "pubDate": "Tue, 01 Dec 2026 17:13:34 GMT",
-    "blog_name": "Automattic for Agencies",
-    "image_url": "https://automattic.com/wp-content/uploads/2026/12/woo-hero-4.webp",
-    "summary": "Holiday shoppers are already buying, and checkout is where those carts are won or lost. Here's a quick checklist to confirm your clients are on the latest PayPal Payments for WooCommerce with Pay..."
+    "summary": "WooCommerce 11.4 adds native MPN support; developers should update integrations, fields, metadata handling, structured data, migrations, and compatibility testing before upgrading."
   },
   {
     "title": "WordPress 7.2 Release Candidate 4",
@@ -46,14 +70,6 @@
     "blog_name": "Kinsta",
     "image_url": "https://kinsta.com/wp-content/uploads/2026/12/your-black-friday-campaign-worked-so-why-arent-customers-buying.png",
     "summary": "Featured image for Your Black Friday campaign worked. Why aren\u2019t customers buying?"
-  },
-  {
-    "title": "November Product Update: Pressable on Zapier, Edge Rules, and Faster Cache Warming",
-    "link": "https://pressable.com/blog/november-product-update-pressable-on-zapier-edge-rules-and-faster-cache-warming/",
-    "pubDate": "Mon, 30 Nov 2026 19:16:59 GMT",
-    "blog_name": "Pressable",
-    "image_url": "https://placehold.co/800x400/cccccc/666666?text=No+Image",
-    "summary": "November brought four updates to MyPressable: a Zapier integration that connects your hosting to the other apps you use, Edge Rules for managing traffic before it reaches WordPress, self-serve Cache..."
   },
   {
     "title": "What you need to know before choosing a payment gateway",
@@ -173,7 +189,7 @@
     "pubDate": "Thu, 19 Nov 2026 20:12:32 GMT",
     "blog_name": "WooCommerce Developer",
     "image_url": "https://placehold.co/800x400/cccccc/666666?text=No+Image",
-    "summary": "WooCommerce 11.3.1 is a security-focused patch release with updates to checkout, customer accounts, permissions, and data handling. The post WooCommerce 11.3.1: Release Notes appeared first on The..."
+    "summary": "WooCommerce 11.3.1 is a security-focused patch release with updates to checkout, customer accounts, permissions, and data handling."
   },
   {
     "title": "Your Pressable Sites Are Protected From the November PHP and NGINX Security Issues",
@@ -189,7 +205,7 @@
     "pubDate": "Thu, 19 Nov 2026 16:45:33 GMT",
     "blog_name": "WooCommerce Developer",
     "image_url": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f4c5.png",
-    "summary": "Join us for a live panel on how AI is changing fraud and security for WooCommerce stores, from card testing and account takeovers to AI-assisted defense. The post Fighting Fraud and Improving..."
+    "summary": "Join us for a live panel on how AI is changing fraud and security for WooCommerce stores, from card testing and account takeovers to AI-assisted defense."
   },
   {
     "title": "Your Site Admin, Automated: 5 Scheduled Tasks to Try With ChatGPT or Claude",
@@ -252,7 +268,7 @@
     "link": "https://automattic.com/for-agencies/blog/wordpress-com-multiple-ssh-keys/",
     "pubDate": "Wed, 18 Nov 2026 13:36:42 GMT",
     "blog_name": "Automattic for Agencies",
-    "image_url": "https://automattic.com/wp-content/uploads/2026/11/understanding-your-wordpress-agent-usage_header_2350x1480-4.webp",
+    "image_url": "https://1.gravatar.com/avatar/aabd08d058a90e86409adb6128672844d9f8a4f805f998483d9187f5e24a569f?s=96&d=https%3A%2F%2F1.gravatar.com%2Favatar%2Fad516503a11cd5ca435acc9bb6523536%3Fs%3D96",
     "summary": "WordPress.com now lets you give each person, pipeline, and AI agent its own SSH key, so you can revoke one without touching anyone else\u2019s access."
   },
   {
@@ -352,14 +368,6 @@
     "summary": "LACMA and Urban Insight share how commit access, clear ownership, and Pantheon\u2019s Drupal release path support production-ready work across a complex web estate."
   },
   {
-    "title": "Start a Newsletter with ChatGPT and Claude",
-    "link": "https://wordpress.com/blog/2026/11/12/start-newsletter-chatgpt-claude/",
-    "pubDate": "Thu, 12 Nov 2026 09:00:00 GMT",
-    "blog_name": "WordPress.com",
-    "image_url": "https://en-blog.files.wordpress.com/2026/11/start-a-newsletter-with-chatgpt-and-claude-header.jpg",
-    "summary": "From a wedding guest list to your first newsletter: see how ChatGPT or Claude can help you build, publish, and send with WordPress.com."
-  },
-  {
     "title": "Own the Pipes, Not the Keys: Who Should Own What Between an Agency and Its Client",
     "link": "https://rocket.net/blog/own-the-pipes-not-the-keys-who-should-own-what-between-an-agency-and-its-client/",
     "pubDate": "Wed, 11 Nov 2026 20:20:57 GMT",
@@ -373,7 +381,7 @@
     "pubDate": "Wed, 11 Nov 2026 19:27:26 GMT",
     "blog_name": "WooCommerce Developer",
     "image_url": "https://placehold.co/800x400/cccccc/666666?text=No+Image",
-    "summary": "Update WooCommerce Stripe Gateway to 11.2.0 or 11.1.2 for an important security fix. The post Security fix for WooCommerce Stripe Gateway: update to 11.2.0 or 11.1.2 appeared first on The WooCommerce..."
+    "summary": "Update WooCommerce Stripe Gateway to 11.2.0 or 11.1.2 for an important security fix."
   },
   {
     "title": "WooCommerce 11.3.0: Release notes",
@@ -381,7 +389,7 @@
     "pubDate": "Wed, 11 Nov 2026 17:06:09 GMT",
     "blog_name": "WooCommerce Developer",
     "image_url": "https://placehold.co/800x400/cccccc/666666?text=No+Image",
-    "summary": "WooCommerce 11.3 gives store owners more control over how products and promotions appear, with new sale-badge options, expanded block styling, and more natural Product Gallery swipes on mobile. The..."
+    "summary": "WooCommerce 11.3 gives store owners more control over how products and promotions appear, with new sale-badge options, expanded block styling, and more natural Product Gallery swipes on mobile."
   },
   {
     "title": "WordCamp Asia 2027 Is Coming to Penang",
@@ -485,7 +493,7 @@
     "pubDate": "Wed, 04 Nov 2026 21:29:42 GMT",
     "blog_name": "WooCommerce Developer",
     "image_url": "https://placehold.co/800x400/cccccc/666666?text=No+Image",
-    "summary": "WooCommerce 11.2.2 has been released with a number of updates focused on security. We strongly recommend updating to the latest release. The post WooCommerce 11.2.2: Release notes appeared first on..."
+    "summary": "WooCommerce 11.2.2 has been released with a number of updates focused on security. We strongly recommend updating to the latest release."
   },
   {
     "title": "Everything that keeps your site safe, now on one page",
@@ -517,7 +525,7 @@
     "pubDate": "Tue, 03 Nov 2026 16:25:00 GMT",
     "blog_name": "WooCommerce Developer",
     "image_url": "https://placehold.co/800x400/cccccc/666666?text=No+Image",
-    "summary": "A subscriptions function security update is now available for WooPayments. If you run the WooPayments plugin, please check your version and update to the fix version listed. The post Security update..."
+    "summary": "A subscriptions function security update is now available for WooPayments. If you run the WooPayments plugin, please check your version and update to the fix version listed."
   },
   {
     "title": "Automated PHP stubs for Woo extensions",
@@ -526,45 +534,5 @@
     "blog_name": "WooCommerce Developer",
     "image_url": "https://placehold.co/800x400/cccccc/666666?text=No+Image",
     "summary": "WooCommerce introduces woocommerce/php-stubs to auto-generate PHP stubs for extensions, allowing PHPStan to verify integrations effectively, avoiding unverified class calls and enhancing..."
-  },
-  {
-    "title": "The Open Source Objections Executives Raise (and the Misconceptions Behind Them)",
-    "link": "https://wpvip.com/blog/open-source-advantages-executives/",
-    "pubDate": "Mon, 02 Nov 2026 20:23:23 GMT",
-    "blog_name": "WordPress VIP",
-    "image_url": "https://placehold.co/800x400/cccccc/666666?text=No+Image",
-    "summary": "Misconceptions can get in the way of getting senior buy-in for important IT investments. Here\u2019s how to turn the conversation around."
-  },
-  {
-    "title": "How the SaaSpocalypse Ended DXP as a Category",
-    "link": "https://pantheon.io/blog/how-saaspocalypse-ended-dxp-category",
-    "pubDate": "Mon, 02 Nov 2026 20:18:56 GMT",
-    "blog_name": "Pantheon",
-    "image_url": "https://placehold.co/800x400/cccccc/666666?text=No+Image",
-    "summary": "With AI changing the unit economics of creating for the web, find out what's next for digital platforms in the post-DXP world."
-  },
-  {
-    "title": "Site Performance Insights: Drilling Deeper Into Your Traffic",
-    "link": "https://pantheon.io/blog/site-performance-insights-drilling-deeper-your-traffic",
-    "pubDate": "Mon, 02 Nov 2026 19:58:35 GMT",
-    "blog_name": "Pantheon",
-    "image_url": "https://placehold.co/800x400/cccccc/666666?text=No+Image",
-    "summary": "move from fleet-level traffic signals to request-level evidence when something on your site, or across your fleet, deserves a closer look."
-  },
-  {
-    "title": "Run your WordPress site from ChatGPT, free to connect",
-    "link": "https://jetpack.com/resources/run-your-wordpress-site-from-chatgpt/",
-    "pubDate": "Mon, 02 Nov 2026 17:03:48 GMT",
-    "blog_name": "Jetpack",
-    "image_url": "https://jetpack.com/wp-content/uploads/2026/10/jetpack-run-your-wordpress-site-from-chatgpt-blog-1680x964-1.png",
-    "summary": "ChatGPT and Claude are free to connect to any Jetpack site. Here\u2019s how to set it up, and 12 things to ask."
-  },
-  {
-    "title": "Protect your profit margins by designing discounts that pay for themselves",
-    "link": "https://woocommerce.com/posts/strategies-how-use-coupons-discounts-without-sacrificing-profits/",
-    "pubDate": "Mon, 02 Nov 2026 15:59:18 GMT",
-    "blog_name": "WooCommerce",
-    "image_url": "https://placehold.co/800x400/cccccc/666666?text=No+Image",
-    "summary": "Too many discount codes eating away at your profits? Learn how to run sales without sacrificing your margins. Proven sales strategies you can use today!"
   }
 ]

@@ -1,5 +1,29 @@
 [
   {
+    "title": "Keeping Your Pantheon Site Healthy: What AI Bots Are Doing to Your Cache",
+    "link": "https://pantheon.io/blog/keeping-your-pantheon-site-healthy-what-ai-bots-are-doing-your-cache",
+    "pubDate": "Fri, 04 Dec 2026 23:37:18 GMT",
+    "blog_name": "Pantheon",
+    "image_url": "https://placehold.co/800x400/cccccc/666666?text=No+Image",
+    "summary": "Tips and practices for unpredictable web traffic on your Next.js, WordPress, and Drupal sites."
+  },
+  {
+    "title": "Next.js 16.5 with Pantheon helps you automate site upgrades safely",
+    "link": "https://pantheon.io/blog/nextjs-16-5-pantheon-helps-you-automate-site-upgrades-safely",
+    "pubDate": "Fri, 04 Dec 2026 19:26:55 GMT",
+    "blog_name": "Pantheon",
+    "image_url": "https://placehold.co/800x400/cccccc/666666?text=No+Image",
+    "summary": "Learn how automated upgrades and Pantheon's Multidev prevent upgrade bottlenecks and keep your sites up to date."
+  },
+  {
+    "title": "What\u2019s New in WordPress 7.2: Improved editor, new design tools, new APIs, and more developer updates",
+    "link": "https://kinsta.com/blog/wordpress-7-2/",
+    "pubDate": "Fri, 04 Dec 2026 17:28:36 GMT",
+    "blog_name": "Kinsta",
+    "image_url": "https://kinsta.com/wp-content/uploads/2026/11/wordpress-7.2.png",
+    "summary": "Featured image for What\u2019s New in WordPress 7.2: Improved editor, new design tools, new APIs, and more developer updates"
+  },
+  {
     "title": "WordPress MCP Is Now Free on Every WordPress.com Plan",
     "link": "https://wordpress.com/blog/2026/12/04/free-wordpress-mcp/",
     "pubDate": "Fri, 04 Dec 2026 00:01:00 GMT",
@@ -142,14 +166,6 @@
     "blog_name": "WordPress.org News",
     "image_url": "https://placehold.co/800x400/cccccc/666666?text=No+Image",
     "summary": "Release Candidate 3 (\u201cRC3\u201d) for WordPress 7.2 is ready for download and testing! This version of the WordPress software is still under development. Please do not install, run, or test this version of..."
-  },
-  {
-    "title": "What to do when your WooCommerce store starts failing during Black Friday",
-    "link": "https://kinsta.com/blog/woocommerce-black-friday/",
-    "pubDate": "Tue, 24 Nov 2026 12:15:01 GMT",
-    "blog_name": "Kinsta",
-    "image_url": "https://kinsta.com/wp-content/uploads/2026/11/what-to-do-when-your-woocommerce-store-starts-failing-during-black-friday.png",
-    "summary": "Featured image for What to do when your WooCommerce store starts failing during Black Friday"
   },
   {
     "title": "Is the WordPress MCP server slow? I timed 160 calls on my own site.",
@@ -502,21 +518,5 @@
     "blog_name": "WordPress VIP",
     "image_url": "https://placehold.co/800x400/cccccc/666666?text=No+Image",
     "summary": "On the one night newsroom websites absolutely cannot go down, we made sure they didn\u2019t."
-  },
-  {
-    "title": "Pantheon achieves ISO 27001 certification",
-    "link": "https://pantheon.io/blog/pantheon-achieves-iso-27001-certification",
-    "pubDate": "Thu, 05 Nov 2026 16:00:41 GMT",
-    "blog_name": "Pantheon",
-    "image_url": "https://placehold.co/800x400/cccccc/666666?text=No+Image",
-    "summary": "Learn how Pantheon's ISO 27001 certification provides enterprise teams with recognized validation of its information security management systems."
-  },
-  {
-    "title": "WooCommerce 11.2.2: Release notes",
-    "link": "https://developer.woocommerce.com/2026/11/04/woocommerce-11-2-2-release-notes/",
-    "pubDate": "Wed, 04 Nov 2026 21:29:42 GMT",
-    "blog_name": "WooCommerce Developer",
-    "image_url": "https://placehold.co/800x400/cccccc/666666?text=No+Image",
-    "summary": "WooCommerce 11.2.2 has been released with a number of updates focused on security. We strongly recommend updating to the latest release."
   }
 ]

@@ -1,11 +1,11 @@
 [
   {
-    "title": "Keeping Your Pantheon Site Healthy: What AI Bots Are Doing to Your Cache",
-    "link": "https://pantheon.io/blog/keeping-your-pantheon-site-healthy-what-ai-bots-are-doing-your-cache",
+    "title": "What AI Bots Are Doing to Your Cache",
+    "link": "https://pantheon.io/blog/what-ai-bots-are-doing-your-cache",
     "pubDate": "Fri, 04 Dec 2026 23:37:18 GMT",
     "blog_name": "Pantheon",
     "image_url": "https://placehold.co/800x400/cccccc/666666?text=No+Image",
-    "summary": "Tips and practices for unpredictable web traffic on your Next.js, WordPress, and Drupal sites."
+    "summary": "Pantheon's tips and practices for unpredictable web traffic on your Next.js, WordPress, and Drupal sites."
   },
   {
     "title": "Next.js 16.5 with Pantheon helps you automate site upgrades safely",
@@ -14,6 +14,14 @@
     "blog_name": "Pantheon",
     "image_url": "https://placehold.co/800x400/cccccc/666666?text=No+Image",
     "summary": "Learn how automated upgrades and Pantheon's Multidev prevent upgrade bottlenecks and keep your sites up to date."
+  },
+  {
+    "title": "Is selling online courses right for your business? Here\u2019s how to decide.",
+    "link": "https://woocommerce.com/posts/how-to-sell-online-courses-wordpress/",
+    "pubDate": "Fri, 04 Dec 2026 19:11:27 GMT",
+    "blog_name": "WooCommerce",
+    "image_url": "https://placehold.co/800x400/cccccc/666666?text=No+Image",
+    "summary": "Considering selling online courses? Learn how to define student outcomes, choose a business model, and sell courses with WooCommerce."
   },
   {
     "title": "What\u2019s New in WordPress 7.2: Improved editor, new design tools, new APIs, and more developer updates",
@@ -246,6 +254,14 @@
     "blog_name": "WooCommerce Developer",
     "image_url": "https://placehold.co/800x400/cccccc/666666?text=No+Image",
     "summary": "WooCommerce 11.3.1 is a security-focused patch release with updates to checkout, customer accounts, permissions, and data handling."
+  },
+  {
+    "title": "AI agents can already buy from your Woo store \u2014 here\u2019s how it works",
+    "link": "https://woocommerce.com/posts/agentic-commerce-payments/",
+    "pubDate": "Thu, 19 Nov 2026 19:17:01 GMT",
+    "blog_name": "WooCommerce",
+    "image_url": "https://placehold.co/800x400/cccccc/666666?text=No+Image",
+    "summary": "Your Woo store can already accept AI agent orders. Here's how it works for you and for your customers."
   },
   {
     "title": "Your Pressable Sites Are Protected From the November PHP and NGINX Security Issues",
@@ -494,13 +510,5 @@
     "blog_name": "Automattic",
     "image_url": "https://automattic.com/wp-content/uploads/2026/11/a8c-blog-launch-01.jpg",
     "summary": "Connect Spacefast to Claude, ChatGPT, Grok Bot, Muse, Cursor, or any AI. Ask it to put your project on Spacefast. A few seconds later, there\u2019s a link in the chat."
-  },
-  {
-    "title": "Choose ecommerce analytics tools based on questions, not features",
-    "link": "https://woocommerce.com/posts/ecommerce-analytics-tools/",
-    "pubDate": "Fri, 06 Nov 2026 18:56:17 GMT",
-    "blog_name": "WooCommerce",
-    "image_url": "https://placehold.co/800x400/cccccc/666666?text=No+Image",
-    "summary": "The right ecommerce analytics tool can make or break fast and efficient business growth. Here are six analytics options for your store."
   }
 ]

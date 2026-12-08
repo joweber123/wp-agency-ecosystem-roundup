@@ -1,5 +1,29 @@
 [
   {
+    "title": "How to set up marketing automation in WooCommerce",
+    "link": "https://woocommerce.com/posts/marketing-automation-woocommerce/",
+    "pubDate": "Tue, 08 Dec 2026 19:07:30 GMT",
+    "blog_name": "WooCommerce",
+    "image_url": "https://placehold.co/800x400/cccccc/666666?text=No+Image",
+    "summary": "Learn how to set up marketing automation in WooCommerce to streamline customer follow-ups, keep tools in sync, and save your team valuable time."
+  },
+  {
+    "title": "WordPress 7.2 \u201cVince\u201d",
+    "link": "https://wordpress.org/news/2026/12/vince/",
+    "pubDate": "Tue, 08 Dec 2026 16:03:52 GMT",
+    "blog_name": "WordPress.org News",
+    "image_url": "https://i0.wp.com/wordpress.org/news/files/2026/12/Release-Edition-Featured-Image-7.2-1.webp?resize=1024%2C535&ssl=1",
+    "summary": "WordPress releases are named after jazz musicians who left a lasting mark on music. WordPress 7.2, code-named \u201cVince,\u201d honors Vince Guaraldi, the gifted San Francisco pianist and composer whose warm,..."
+  },
+  {
+    "title": "AI is accelerating vulnerability research. Can WordPress security keep up?",
+    "link": "https://kinsta.com/blog/wordpress-vulnerability-protection-ai/",
+    "pubDate": "Tue, 08 Dec 2026 12:30:10 GMT",
+    "blog_name": "Kinsta",
+    "image_url": "https://kinsta.com/wp-content/uploads/2026/12/ai-is-accelerating-vulnerability-research-can-wordpress-security-keep-up-1.png",
+    "summary": "Featured image for AI is accelerating vulnerability research. Can WordPress security keep up?"
+  },
+  {
     "title": "What AI Bots Are Doing to Your Cache",
     "link": "https://pantheon.io/blog/what-ai-bots-are-doing-your-cache",
     "pubDate": "Fri, 04 Dec 2026 23:37:18 GMT",
@@ -134,14 +158,6 @@
     "blog_name": "WordPress.org News",
     "image_url": "https://placehold.co/800x400/cccccc/666666?text=No+Image",
     "summary": "This version of the WordPress software is still under development. Please do not install, run, or test this version of WordPress on production or mission-critical websites. Instead, it\u2019s recommended..."
-  },
-  {
-    "title": "Your Black Friday campaign worked. Why aren\u2019t customers buying?",
-    "link": "https://kinsta.com/blog/your-black-friday-campaign/",
-    "pubDate": "Tue, 01 Dec 2026 13:15:44 GMT",
-    "blog_name": "Kinsta",
-    "image_url": "https://kinsta.com/wp-content/uploads/2026/12/your-black-friday-campaign-worked-so-why-arent-customers-buying.png",
-    "summary": "Featured image for Your Black Friday campaign worked. Why aren\u2019t customers buying?"
   },
   {
     "title": "November Product Update: Pressable on Zapier, Edge Rules, and Faster Cache Warming",
@@ -478,14 +494,6 @@
     "blog_name": "Pantheon",
     "image_url": "https://placehold.co/800x400/cccccc/666666?text=No+Image",
     "summary": "Learn about Agentic Fleet Management, our way to see, operate, and govern many sites as one system."
-  },
-  {
-    "title": "WordPress 7.2 Beta 5",
-    "link": "https://wordpress.org/news/2026/11/wordpress-7-2-beta-5/",
-    "pubDate": "Tue, 10 Nov 2026 16:59:09 GMT",
-    "blog_name": "WordPress.org News",
-    "image_url": "https://placehold.co/800x400/cccccc/666666?text=No+Image",
-    "summary": "WordPress 7.2 Beta 5 is ready for download and testing! This beta release is intended for testing and development only. Please do not install, run, or test this version of WordPress on production or..."
   },
   {
     "title": "Pressable\u2019s Zapier Integration: Automate Your WordPress Hosting",

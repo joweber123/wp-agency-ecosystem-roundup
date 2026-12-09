@@ -1,5 +1,21 @@
 [
   {
+    "title": "Don't let Next.js become a shadow IT headache",
+    "link": "https://pantheon.io/blog/dont-let-nextjs-become-shadow-it-headache",
+    "pubDate": "Wed, 09 Dec 2026 17:08:53 GMT",
+    "blog_name": "Pantheon",
+    "image_url": "https://placehold.co/800x400/cccccc/666666?text=No+Image",
+    "summary": "Learn how Pantheon can help with vendor sprawl by unifying Next.js frontends with WordPress or Drupal backends under a single governance platform."
+  },
+  {
+    "title": "This Village in Japan Is Bringing WordPress to a Classroom of Over-50s",
+    "link": "https://wordpress.com/blog/2026/12/09/digital-literacy-japan/",
+    "pubDate": "Wed, 09 Dec 2026 00:28:41 GMT",
+    "blog_name": "WordPress.com",
+    "image_url": "https://en-blog.files.wordpress.com/2026/12/a-village-in-japan-is-bringing-wordpress-to-a-classroom-of-over-50s.png",
+    "summary": "A village of fewer than 600 people is making room for a second act. Kaito Hanamori shares how its digital-literacy partnership with Automattic began."
+  },
+  {
     "title": "How to set up marketing automation in WooCommerce",
     "link": "https://woocommerce.com/posts/marketing-automation-woocommerce/",
     "pubDate": "Tue, 08 Dec 2026 19:07:30 GMT",
@@ -408,14 +424,6 @@
     "summary": "New research from WordPress VIP and Human Made shows the gaps between pilots and full-scale deployment."
   },
   {
-    "title": "WordPress.com Changelog: Easily Migrate Your Site and Get Developer Tools on Every Paid Plan",
-    "link": "https://wordpress.com/blog/2026/11/13/changelog-move-developer-tools/",
-    "pubDate": "Fri, 13 Nov 2026 22:30:00 GMT",
-    "blog_name": "WordPress.com",
-    "image_url": "https://en-blog.files.wordpress.com/2026/11/easy-migrations-and-developer-tools.jpg",
-    "summary": "Move your site to WordPress.com, get SSH and WP-CLI on every paid plan, and let your AI assistant do more."
-  },
-  {
     "title": "AI Visibility Is Making Content Freshness a Critical KPI",
     "link": "https://wpvip.com/blog/ai-visibility-content-freshness/",
     "pubDate": "Fri, 13 Nov 2026 19:34:09 GMT",
@@ -488,35 +496,11 @@
     "summary": "A decision framework for choosing a CMS for higher education: how to weigh accessibility deadlines, security authorizations like TX-RAMP and FedRAMP, multisite governance, and content ownership..."
   },
   {
-    "title": "Your Web Portfolio Needs an Operating Model",
-    "link": "https://pantheon.io/blog/your-web-portfolio-needs-operating-model",
-    "pubDate": "Tue, 10 Nov 2026 19:29:12 GMT",
-    "blog_name": "Pantheon",
-    "image_url": "https://placehold.co/800x400/cccccc/666666?text=No+Image",
-    "summary": "Learn about Agentic Fleet Management, our way to see, operate, and govern many sites as one system."
-  },
-  {
     "title": "Pressable\u2019s Zapier Integration: Automate Your WordPress Hosting",
     "link": "https://pressable.com/blog/pressables-zapier-integration-automate-your-wordpress-hosting/",
     "pubDate": "Tue, 10 Nov 2026 12:00:00 GMT",
     "blog_name": "Pressable",
     "image_url": "https://placehold.co/800x400/cccccc/666666?text=No+Image",
     "summary": "Most hosting tasks are really just reactions to an event. A site gets flagged as compromised, and someone posts in Slack. A deploy finishes, and someone remembers to clear the cache. A deal closes,..."
-  },
-  {
-    "title": "We went looking: What Woo has done about security since June",
-    "link": "https://woocommerce.com/posts/woo-latest-security/",
-    "pubDate": "Mon, 09 Nov 2026 16:46:09 GMT",
-    "blog_name": "WooCommerce",
-    "image_url": "https://placehold.co/800x400/cccccc/666666?text=No+Image",
-    "summary": "Why so many WooCommerce security updates? Well, we went looking. Here\u2019s what we found, what we changed, and what you can do now to take action."
-  },
-  {
-    "title": "Meet Spacefast, Everything Your Agents Need to Bring Your Ideas to Life",
-    "link": "https://automattic.com/2026/11/09/meet-spacefast/",
-    "pubDate": "Mon, 09 Nov 2026 14:00:00 GMT",
-    "blog_name": "Automattic",
-    "image_url": "https://automattic.com/wp-content/uploads/2026/11/a8c-blog-launch-01.jpg",
-    "summary": "Connect Spacefast to Claude, ChatGPT, Grok Bot, Muse, Cursor, or any AI. Ask it to put your project on Spacefast. A few seconds later, there\u2019s a link in the chat."
   }
 ]

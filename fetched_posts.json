@@ -1,5 +1,77 @@
 [
   {
+    "title": "WordPress Agent Credits: What\u2019s Included in Your Plan",
+    "link": "https://wordpress.com/blog/2026/12/10/wordpress-agent-ai-credits/",
+    "pubDate": "Thu, 10 Dec 2026 23:17:17 GMT",
+    "blog_name": "WordPress.com",
+    "image_url": "https://en-blog.files.wordpress.com/2026/12/wordpress-agent-credits-whats-included-in-your-plan.png",
+    "summary": "Your WordPress Agent usage now has a visible balance. See what\u2019s included in your plan and what happens when you need more credits."
+  },
+  {
+    "title": "How 500 Designs Cut a High-Traffic Client\u2019s Hosting Costs in Half by Buying Less Than They Planned",
+    "link": "https://automattic.com/for-agencies/blog/500-designs-pressable-hosting-costs/",
+    "pubDate": "Thu, 10 Dec 2026 19:45:52 GMT",
+    "blog_name": "Automattic for Agencies",
+    "image_url": "https://automattic.com/wp-content/uploads/2026/12/a4a-blog-cover-gwuog3jv.png",
+    "summary": "500 Designs moved Fresh Del Monte to a Pressable plan sized to the site\u2019s traffic data, cut hosting costs in half, and now runs the same model across more than 75 accounts."
+  },
+  {
+    "title": "Security update for WooCommerce 9.8.7\u201311.3.1",
+    "link": "https://developer.woocommerce.com/2026/12/10/security-update-for-woocommerce-9-8-7-11-3-1/",
+    "pubDate": "Thu, 10 Dec 2026 19:18:21 GMT",
+    "blog_name": "WooCommerce Developer",
+    "image_url": "https://placehold.co/800x400/cccccc/666666?text=No+Image",
+    "summary": "WooCommerce 11.3.2 fixes a security issue affecting versions 9.8.7\u201311.3.1. Update now."
+  },
+  {
+    "title": "WooCommerce 11.3.2 Release Notes",
+    "link": "https://developer.woocommerce.com/2026/12/10/woocommerce-11-3-2/",
+    "pubDate": "Thu, 10 Dec 2026 19:07:12 GMT",
+    "blog_name": "WooCommerce Developer",
+    "image_url": "https://placehold.co/800x400/cccccc/666666?text=No+Image",
+    "summary": "WooCommerce 11.3.2 hardens security and introduces better PHP 8.5 compatibility."
+  },
+  {
+    "title": "Your Newsletter Emails Now Look Like Your Site",
+    "link": "https://wordpress.com/blog/2026/12/10/newsletter-email-design/",
+    "pubDate": "Thu, 10 Dec 2026 15:00:00 GMT",
+    "blog_name": "WordPress.com",
+    "image_url": "https://en-blog.files.wordpress.com/2026/12/your-newsletter-emails-now-look-like-your-site.png",
+    "summary": "Your site\u2019s colors and fonts can now carry through to your newsletter, with automatic matching for block themes and options to customize."
+  },
+  {
+    "title": "The teams winning with AI aren\u2019t the ones using the most AI",
+    "link": "https://kinsta.com/blog/ai-workflows-for-agencies/",
+    "pubDate": "Thu, 10 Dec 2026 13:15:07 GMT",
+    "blog_name": "Kinsta",
+    "image_url": "https://kinsta.com/wp-content/uploads/2026/12/the-teams-winning-with-ai-arent-the-ones-using-the-most-ai.png",
+    "summary": "Featured image for The teams winning with AI aren\u2019t the ones using the most AI"
+  },
+  {
+    "title": "PHP 8.6 benchmarks: The state of PHP performance across 13 CMSs and frameworks",
+    "link": "https://kinsta.com/blog/php-benchmarks/",
+    "pubDate": "Thu, 10 Dec 2026 05:52:12 GMT",
+    "blog_name": "Kinsta",
+    "image_url": "https://kinsta.com/wp-content/uploads/2025/12/2026-php-benchmarks.png",
+    "summary": "Featured image for PHP 8.6 benchmarks: The state of PHP performance across 13 CMSs and frameworks"
+  },
+  {
+    "title": "Gift a Website to the Dreamer in Your Life",
+    "link": "https://wordpress.com/blog/2026/12/09/gift-a-website/",
+    "pubDate": "Wed, 09 Dec 2026 22:56:30 GMT",
+    "blog_name": "WordPress.com",
+    "image_url": "https://en-blog.files.wordpress.com/2026/12/gift-a-website-to-the-dreamer-in-your-life.png",
+    "summary": "They have the idea. Give them a year of WordPress.com to help them get started."
+  },
+  {
+    "title": "Why Certification Is Becoming Table Stakes for WordPress Agencies",
+    "link": "https://automattic.com/for-agencies/blog/why-certification-is-becoming-table-stakes-for-wordpress-agencies/",
+    "pubDate": "Wed, 09 Dec 2026 20:51:08 GMT",
+    "blog_name": "Automattic for Agencies",
+    "image_url": "https://automattic.com/wp-content/uploads/2026/12/a4a-blog-cover-2omk1yji.png",
+    "summary": "\"WordPress developer\" can mean absolutely anything. Here's how the Advanced Professional WordPress Developer Certification gives agencies a way to prove it, and how to get up to 50% off the exam."
+  },
+  {
     "title": "Don't let Next.js become a shadow IT headache",
     "link": "https://pantheon.io/blog/dont-let-nextjs-become-shadow-it-headache",
     "pubDate": "Wed, 09 Dec 2026 17:08:53 GMT",
@@ -64,14 +136,6 @@
     "summary": "Considering selling online courses? Learn how to define student outcomes, choose a business model, and sell courses with WooCommerce."
   },
   {
-    "title": "What\u2019s New in WordPress 7.2: Improved editor, new design tools, new APIs, and more developer updates",
-    "link": "https://kinsta.com/blog/wordpress-7-2/",
-    "pubDate": "Fri, 04 Dec 2026 17:28:36 GMT",
-    "blog_name": "Kinsta",
-    "image_url": "https://kinsta.com/wp-content/uploads/2026/11/wordpress-7.2.png",
-    "summary": "Featured image for What\u2019s New in WordPress 7.2: Improved editor, new design tools, new APIs, and more developer updates"
-  },
-  {
     "title": "WordPress MCP Is Now Free on Every WordPress.com Plan",
     "link": "https://wordpress.com/blog/2026/12/04/free-wordpress-mcp/",
     "pubDate": "Fri, 04 Dec 2026 00:01:00 GMT",
@@ -94,14 +158,6 @@
     "blog_name": "WooCommerce Developer",
     "image_url": "https://developer.woocommerce.com/wp-content/uploads/sites/2/2026/12/five-store-blueprints-diagonal.png",
     "summary": "WordPress Studio makes local WooCommerce development easier with blueprints, bundled WP-CLI and WC-CLI, and integrated AI skills for design and development."
-  },
-  {
-    "title": "AI can make WordPress changes in seconds. Who decides what goes live?",
-    "link": "https://kinsta.com/blog/ai-wordpress-changes/",
-    "pubDate": "Thu, 03 Dec 2026 13:00:40 GMT",
-    "blog_name": "Kinsta",
-    "image_url": "https://kinsta.com/wp-content/uploads/2026/12/ai-can-make-wordpress-changes-in-seconds-who-decides-what-goes-live.png",
-    "summary": "Featured image for AI can make WordPress changes in seconds. Who decides what goes live?"
   },
   {
     "title": "Changes to block integration hook timing in WooCommerce 11.4",
@@ -312,14 +368,6 @@
     "summary": "Join us for a live panel on how AI is changing fraud and security for WooCommerce stores, from card testing and account takeovers to AI-assisted defense."
   },
   {
-    "title": "Your Site Admin, Automated: 5 Scheduled Tasks to Try With ChatGPT or Claude",
-    "link": "https://wordpress.com/blog/2026/11/19/ai-scheduled-tasks/",
-    "pubDate": "Thu, 19 Nov 2026 02:15:00 GMT",
-    "blog_name": "WordPress.com",
-    "image_url": "https://en-blog.files.wordpress.com/2026/11/your-site-admin-automated-5-scheduled-tasks-to-try-with-chatgpt-or-claude.png",
-    "summary": "Your website needs regular attention. These five ready-to-use prompts put site checks, traffic reports, and content planning on a schedule with ChatGPT or Claude."
-  },
-  {
     "title": "Headless Beyond the Hype: How americaneagle.com and Planeteria Make Decoupling Work",
     "link": "https://pantheon.io/blog/headless-beyond-hype-how-americaneaglecom-and-planeteria-make-decoupling-work",
     "pubDate": "Thu, 19 Nov 2026 00:02:01 GMT",
@@ -334,14 +382,6 @@
     "blog_name": "WooCommerce",
     "image_url": "https://placehold.co/800x400/cccccc/666666?text=No+Image",
     "summary": "How much do you really know about your customers? Learn why buyer personas are the foundation of your business & how to create your own in just four steps."
-  },
-  {
-    "title": "Bring Your Own Agents to WordPress Studio",
-    "link": "https://wordpress.com/blog/2026/11/18/wordpress-studio-agents/",
-    "pubDate": "Wed, 18 Nov 2026 23:02:07 GMT",
-    "blog_name": "WordPress.com",
-    "image_url": "https://en-blog.files.wordpress.com/2026/11/bring-your-ai-studio.png",
-    "summary": "WordPress Studio 2.3 lets you connect the AI you already pay for, like a ChatGPT plan, a Claude subscription, or GitHub Copilot, choose your model in every chat, and publish to WordPress.com."
   },
   {
     "title": "Turn a prospect\u2019s homepage into your next winning pitch",
@@ -406,14 +446,6 @@
     "blog_name": "Pantheon",
     "image_url": "https://placehold.co/800x400/cccccc/666666?text=No+Image",
     "summary": "Meaningful human involvement gives reviewers context, questions and a way to intervene as AI does its work."
-  },
-  {
-    "title": "How One Teacher Turns Digital Marketing Lessons Into Real Websites",
-    "link": "https://wordpress.com/blog/2026/11/16/teaching-digital-marketing/",
-    "pubDate": "Mon, 16 Nov 2026 20:09:00 GMT",
-    "blog_name": "WordPress.com",
-    "image_url": "https://en-blog.files.wordpress.com/2026/11/teacher-profile-elena-rodriguez-lago.png",
-    "summary": "Every student starts with a fictional business. Here's how one teacher turns that idea into a year-long digital marketing project on WordPress.com."
   },
   {
     "title": "4 AI Readiness Findings Every Marketing Leader Should Know",
@@ -486,21 +518,5 @@
     "blog_name": "WordPress.org News",
     "image_url": "https://i0.wp.com/wordpress.org/news/files/2026/11/34544681862_e804672e3e_k.jpg?resize=1024%2C684&ssl=1",
     "summary": "Next year, WordCamp Asia 2027 heads to Penang, Malaysia. From April 9 to 11, the WordPress community will gather at the Penang Waterfront Convention Centre for three days of contribution, learning,..."
-  },
-  {
-    "title": "What\u2019s the Best CMS for Higher Education? Everything You Need to Know",
-    "link": "https://wpvip.com/blog/best-cms-for-higher-education/",
-    "pubDate": "Tue, 10 Nov 2026 20:14:45 GMT",
-    "blog_name": "WordPress VIP",
-    "image_url": "https://placehold.co/800x400/cccccc/666666?text=No+Image",
-    "summary": "A decision framework for choosing a CMS for higher education: how to weigh accessibility deadlines, security authorizations like TX-RAMP and FedRAMP, multisite governance, and content ownership..."
-  },
-  {
-    "title": "Pressable\u2019s Zapier Integration: Automate Your WordPress Hosting",
-    "link": "https://pressable.com/blog/pressables-zapier-integration-automate-your-wordpress-hosting/",
-    "pubDate": "Tue, 10 Nov 2026 12:00:00 GMT",
-    "blog_name": "Pressable",
-    "image_url": "https://placehold.co/800x400/cccccc/666666?text=No+Image",
-    "summary": "Most hosting tasks are really just reactions to an event. A site gets flagged as compromised, and someone posts in Slack. A deploy finishes, and someone remembers to clear the cache. A deal closes,..."
   }
 ]

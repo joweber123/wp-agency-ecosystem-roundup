@@ -8,6 +8,14 @@
     "summary": "Attackers are using AI to find and exploit website flaws faster. What that means for your site, and what our security team is doing about it."
   },
   {
+    "title": "Jetpack 16.5 release: The new Stats for everyone, AI that works with Jetpack, and more",
+    "link": "https://jetpack.com/resources/jetpack-16-5-new-stats-ai-and-more/",
+    "pubDate": "Fri, 11 Dec 2026 06:50:00 GMT",
+    "blog_name": "Jetpack",
+    "image_url": "https://jetpack.com/wp-content/uploads/2026/12/jetpack-16-5-featured-1680x964-1.png",
+    "summary": "Jetpack 16.5 is out now. It was released on December 8, 2026, and it\u2019s a big one if you like keeping an eye on your numbers. Here\u2019s what\u2019s new, starting with the features I\u2019m most excited about. The..."
+  },
+  {
     "title": "WordPress Agent Credits: What\u2019s Included in Your Plan",
     "link": "https://wordpress.com/blog/2026/12/10/wordpress-agent-ai-credits/",
     "pubDate": "Thu, 10 Dec 2026 23:17:17 GMT",
@@ -416,6 +424,14 @@
     "summary": "WordPress.com now lets you give each person, pipeline, and AI agent its own SSH key, so you can revoke one without touching anyone else\u2019s access."
   },
   {
+    "title": "What Does an AI-Ready WordPress Agency Actually Look Like?",
+    "link": "https://rocket.net/blog/ai-ready-wordpress-agency/",
+    "pubDate": "Tue, 17 Nov 2026 17:18:24 GMT",
+    "blog_name": "Rocket.net",
+    "image_url": "https://placehold.co/800x400/cccccc/666666?text=No+Image",
+    "summary": "AI-ready means control, evidence, and economics. Limited permissions, proof of what happened, and time saved that beats the cost of review, upkeep, and recovery."
+  },
+  {
     "title": "WordPress 7.2 Release Candidate 1",
     "link": "https://wordpress.org/news/2026/11/wordpress-7-2-release-candidate-1/",
     "pubDate": "Tue, 17 Nov 2026 16:04:13 GMT",
@@ -470,13 +486,5 @@
     "blog_name": "WordPress.org News",
     "image_url": "https://i0.wp.com/wordpress.org/news/files/2026/11/reprint-hero-scaled.png?resize=2560%2C1440&ssl=1",
     "summary": "Reprint is a free, open-source, PHP-based tool that copies a WordPress site\u2019s files and database. The plugin is available in the WordPress.org Plugin Directory, along with the command-line client..."
-  },
-  {
-    "title": "Beyond the Technology: How LACMA and Urban Insight Share the Release",
-    "link": "https://pantheon.io/blog/beyond-technology-how-lacma-and-urban-insight-share-release",
-    "pubDate": "Thu, 12 Nov 2026 22:31:01 GMT",
-    "blog_name": "Pantheon",
-    "image_url": "https://placehold.co/800x400/cccccc/666666?text=No+Image",
-    "summary": "LACMA and Urban Insight share how commit access, clear ownership, and Pantheon\u2019s Drupal release path support production-ready work across a complex web estate."
   }
 ]

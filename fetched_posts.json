@@ -462,29 +462,5 @@
     "blog_name": "WordPress VIP",
     "image_url": "https://placehold.co/800x400/cccccc/666666?text=No+Image",
     "summary": "New research from WordPress VIP and Human Made shows the gaps between pilots and full-scale deployment."
-  },
-  {
-    "title": "AI Visibility Is Making Content Freshness a Critical KPI",
-    "link": "https://wpvip.com/blog/ai-visibility-content-freshness/",
-    "pubDate": "Fri, 13 Nov 2026 19:34:09 GMT",
-    "blog_name": "WordPress VIP",
-    "image_url": "https://placehold.co/800x400/cccccc/666666?text=No+Image",
-    "summary": "The notion of offering audiences \u2018the latest news\u2019 is more important than it\u2019s ever been. Here\u2019s how to operationalize it."
-  },
-  {
-    "title": "Best CMS for Government: Platforms Compared by Type of Public Body",
-    "link": "https://wpvip.com/blog/best-cms-for-government/",
-    "pubDate": "Fri, 13 Nov 2026 15:10:46 GMT",
-    "blog_name": "WordPress VIP",
-    "image_url": "https://placehold.co/800x400/cccccc/666666?text=No+Image",
-    "summary": "The right CMS for government depends on who\u2019s buying it. Here\u2019s how ten platforms stack up on FedRAMP, GovRAMP, and TX-RAMP."
-  },
-  {
-    "title": "Copy Your WordPress Site with Reprint",
-    "link": "https://wordpress.org/news/2026/11/reprint-your-site/",
-    "pubDate": "Fri, 13 Nov 2026 12:00:00 GMT",
-    "blog_name": "WordPress.org News",
-    "image_url": "https://i0.wp.com/wordpress.org/news/files/2026/11/reprint-hero-scaled.png?resize=2560%2C1440&ssl=1",
-    "summary": "Reprint is a free, open-source, PHP-based tool that copies a WordPress site\u2019s files and database. The plugin is available in the WordPress.org Plugin Directory, along with the command-line client..."
   }
 ]

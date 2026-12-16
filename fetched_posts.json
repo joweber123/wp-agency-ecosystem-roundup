@@ -1,11 +1,43 @@
 [
   {
+    "title": "WordCamp India 2027 is Coming to Ahmedabad",
+    "link": "https://wordpress.org/news/2026/12/wc-india-coming-to-ahmedabad/",
+    "pubDate": "Tue, 15 Dec 2026 16:56:21 GMT",
+    "blog_name": "WordPress.org News",
+    "image_url": "https://i0.wp.com/wordpress.org/news/files/2026/12/Untitled-Design-10.jpg?resize=1024%2C576&ssl=1",
+    "summary": "Kem Cho, WordPress Community! Ahmedabad, Gujarat, will host WordCamp India 2027, marking the very first edition of WordCamp India as a flagship event. The local team is planning for November 2027...."
+  },
+  {
+    "title": "2026 at Pressable: A Year in Review",
+    "link": "https://pressable.com/blog/2026-at-pressable-a-year-in-review/",
+    "pubDate": "Tue, 15 Dec 2026 14:00:00 GMT",
+    "blog_name": "Pressable",
+    "image_url": "https://placehold.co/800x400/cccccc/666666?text=No+Image",
+    "summary": "2026 was a big year at Pressable. We shipped more than 70 updates to MyPressable, launched Pressable MCP, and rebuilt a lot of the tools you use every day to manage your sites. Before we [\u2026] The post..."
+  },
+  {
+    "title": "Is Kinsta good for small e-commerce businesses? What store owners need to know",
+    "link": "https://kinsta.com/blog/kinsta-for-small-ecommerce-businesses/",
+    "pubDate": "Tue, 15 Dec 2026 13:00:41 GMT",
+    "blog_name": "Kinsta",
+    "image_url": "https://kinsta.com/wp-content/uploads/2026/12/is-kinsta-good-for-small-e-commerce-businesses.png",
+    "summary": "Featured image for Is Kinsta good for small e-commerce businesses? What store owners need to know"
+  },
+  {
     "title": "WordPress 7.2 Is Here: Features Worth Trying First",
     "link": "https://wordpress.com/blog/2026/12/15/wordpress-7-2-vince/",
     "pubDate": "Tue, 15 Dec 2026 02:31:01 GMT",
     "blog_name": "WordPress.com",
-    "image_url": "https://en-blog.files.wordpress.com/2026/12/wordpress-7-2-highlight-grid-header.webp",
+    "image_url": "https://en.blog.wordpress.com/wp-content/uploads/2026/12/wordpress-7-2-highlight-grid-header.webp",
     "summary": "Try the new theme in two different lights, give your photos more room on a phone, and see where a little trick from 2007 takes you."
+  },
+  {
+    "title": "Rethink your ecommerce landing page design strategy for 2027",
+    "link": "https://woocommerce.com/posts/landing-page-design/",
+    "pubDate": "Mon, 14 Dec 2026 23:53:37 GMT",
+    "blog_name": "WooCommerce",
+    "image_url": "https://placehold.co/800x400/cccccc/666666?text=No+Image",
+    "summary": "Changes to ad platforms and the rise of AI shoppers have reshaped the landing page design game. Here's how to think about your 2027 strategy."
   },
   {
     "title": "Your Agency's Hours Are Moving. See Where Alloy's P1 Build Puts Them.",
@@ -28,7 +60,7 @@
     "link": "https://wordpress.com/blog/2026/12/12/ai-website-security/",
     "pubDate": "Sat, 12 Dec 2026 00:36:23 GMT",
     "blog_name": "WordPress.com",
-    "image_url": "https://en-blog.files.wordpress.com/2026/12/keeping-your-site-safe-as-ai-speeds-up-cyberattacks.png",
+    "image_url": "https://en.blog.wordpress.com/wp-content/uploads/2026/12/keeping-your-site-safe-as-ai-speeds-up-cyberattacks.png",
     "summary": "Attackers are using AI to find and exploit website flaws faster. What that means for your site, and what our security team is doing about it."
   },
   {
@@ -44,7 +76,7 @@
     "link": "https://wordpress.com/blog/2026/12/10/wordpress-agent-ai-credits/",
     "pubDate": "Thu, 10 Dec 2026 23:17:17 GMT",
     "blog_name": "WordPress.com",
-    "image_url": "https://en-blog.files.wordpress.com/2026/12/wordpress-agent-credits-whats-included-in-your-plan.png",
+    "image_url": "https://en.blog.wordpress.com/wp-content/uploads/2026/12/wordpress-agent-credits-whats-included-in-your-plan.png",
     "summary": "Your WordPress Agent usage now has a visible balance. See what\u2019s included in your plan and what happens when you need more credits."
   },
   {
@@ -76,7 +108,7 @@
     "link": "https://wordpress.com/blog/2026/12/10/newsletter-email-design/",
     "pubDate": "Thu, 10 Dec 2026 15:00:00 GMT",
     "blog_name": "WordPress.com",
-    "image_url": "https://en-blog.files.wordpress.com/2026/12/your-newsletter-emails-now-look-like-your-site.png",
+    "image_url": "https://en.blog.wordpress.com/wp-content/uploads/2026/12/your-newsletter-emails-now-look-like-your-site.png",
     "summary": "Your site\u2019s colors and fonts can now carry through to your newsletter, with automatic matching for block themes and options to customize."
   },
   {
@@ -100,7 +132,7 @@
     "link": "https://wordpress.com/blog/2026/12/09/gift-a-website/",
     "pubDate": "Wed, 09 Dec 2026 22:56:30 GMT",
     "blog_name": "WordPress.com",
-    "image_url": "https://en-blog.files.wordpress.com/2026/12/gift-a-website-to-the-dreamer-in-your-life.png",
+    "image_url": "https://en.blog.wordpress.com/wp-content/uploads/2026/12/gift-a-website-to-the-dreamer-in-your-life.png",
     "summary": "They have the idea. Give them a year of WordPress.com to help them get started."
   },
   {
@@ -124,7 +156,7 @@
     "link": "https://wordpress.com/blog/2026/12/09/digital-literacy-japan/",
     "pubDate": "Wed, 09 Dec 2026 00:28:41 GMT",
     "blog_name": "WordPress.com",
-    "image_url": "https://en-blog.files.wordpress.com/2026/12/a-village-in-japan-is-bringing-wordpress-to-a-classroom-of-over-50s.png",
+    "image_url": "https://en.blog.wordpress.com/wp-content/uploads/2026/12/a-village-in-japan-is-bringing-wordpress-to-a-classroom-of-over-50s.png",
     "summary": "A village of fewer than 600 people is making room for a second act. Kaito Hanamori shares how its digital-literacy partnership with Automattic began."
   },
   {
@@ -142,14 +174,6 @@
     "blog_name": "WordPress.org News",
     "image_url": "https://i0.wp.com/wordpress.org/news/files/2026/12/Release-Edition-Featured-Image-7.2-1.webp?resize=1024%2C535&ssl=1",
     "summary": "WordPress releases are named after jazz musicians who left a lasting mark on music. WordPress 7.2, code-named \u201cVince,\u201d honors Vince Guaraldi, the gifted San Francisco pianist and composer whose warm,..."
-  },
-  {
-    "title": "AI is accelerating vulnerability research. Can WordPress security keep up?",
-    "link": "https://kinsta.com/blog/wordpress-vulnerability-protection-ai/",
-    "pubDate": "Tue, 08 Dec 2026 12:30:10 GMT",
-    "blog_name": "Kinsta",
-    "image_url": "https://kinsta.com/wp-content/uploads/2026/12/ai-is-accelerating-vulnerability-research-can-wordpress-security-keep-up-1.png",
-    "summary": "Featured image for AI is accelerating vulnerability research. Can WordPress security keep up?"
   },
   {
     "title": "What AI Bots Are Doing to Your Cache",
@@ -180,7 +204,7 @@
     "link": "https://wordpress.com/blog/2026/12/04/free-wordpress-mcp/",
     "pubDate": "Fri, 04 Dec 2026 00:01:00 GMT",
     "blog_name": "WordPress.com",
-    "image_url": "https://en-blog.files.wordpress.com/2026/12/wordpress-mcp-is-now-free-on-every-wordpress.com_.png",
+    "image_url": "https://en.blog.wordpress.com/wp-content/uploads/2026/12/wordpress-mcp-is-now-free-on-every-wordpress.com_.png",
     "summary": "Keep working on your site with the AI you already use. The connection is free on every WordPress.com plan."
   },
   {
@@ -220,7 +244,7 @@
     "link": "https://wordpress.com/blog/2026/12/02/changelog-legacy-contact-layouts/",
     "pubDate": "Wed, 02 Dec 2026 21:56:08 GMT",
     "blog_name": "WordPress.com",
-    "image_url": "https://en-blog.files.wordpress.com/2026/12/changelog-dec-1-blog-header403x.jpg",
+    "image_url": "https://en.blog.wordpress.com/wp-content/uploads/2026/12/changelog-dec-1-blog-header403x.jpg",
     "summary": "Legacy contacts, new layout controls, and WordPress.com support from your AI lead this round of updates."
   },
   {
@@ -236,7 +260,7 @@
     "link": "https://wordpress.com/blog/2026/12/01/hugh-howey/",
     "pubDate": "Tue, 01 Dec 2026 19:16:47 GMT",
     "blog_name": "WordPress.com",
-    "image_url": "https://en-blog.files.wordpress.com/2026/12/silo-author-hugh-howey-on-building-worlds-at-the-edge-of-civilization.png",
+    "image_url": "https://en.blog.wordpress.com/wp-content/uploads/2026/12/silo-author-hugh-howey-on-building-worlds-at-the-edge-of-civilization.png",
     "summary": "From the yachts that inspired Wool to the writing app he built himself, Hugh Howey explains why he keeps doing things his own way."
   },
   {
@@ -292,7 +316,7 @@
     "link": "https://wordpress.com/blog/2026/11/27/black-friday-2026/",
     "pubDate": "Fri, 27 Nov 2026 07:30:00 GMT",
     "blog_name": "WordPress.com",
-    "image_url": "https://en-blog.files.wordpress.com/2026/10/10-black-friday-ideas-for-small-businesses-that-go-beyond-discounts.png",
+    "image_url": "https://en.blog.wordpress.com/wp-content/uploads/2026/10/10-black-friday-ideas-for-small-businesses-that-go-beyond-discounts.png",
     "summary": "Give your next big idea a home. Discover new ways to build, manage, and grow your website."
   },
   {
@@ -438,14 +462,6 @@
     "blog_name": "Automattic for Agencies",
     "image_url": "https://automattic.com/wp-content/uploads/2026/11/understanding-your-wordpress-agent-usage_header_2350x1480-4.webp",
     "summary": "WordPress.com now lets you give each person, pipeline, and AI agent its own SSH key, so you can revoke one without touching anyone else\u2019s access."
-  },
-  {
-    "title": "What Does an AI-Ready WordPress Agency Actually Look Like?",
-    "link": "https://rocket.net/blog/ai-ready-wordpress-agency/",
-    "pubDate": "Tue, 17 Nov 2026 17:18:24 GMT",
-    "blog_name": "Rocket.net",
-    "image_url": "https://placehold.co/800x400/cccccc/666666?text=No+Image",
-    "summary": "AI-ready means control, evidence, and economics. Limited permissions, proof of what happened, and time saved that beats the cost of review, upkeep, and recovery."
   },
   {
     "title": "WordPress 7.2 Release Candidate 1",

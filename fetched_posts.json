@@ -1,19 +1,19 @@
 [
   {
+    "title": "The WordPress Ski Club Collection Is Now Available",
+    "link": "https://wordpress.org/news/2026/12/wp-ski-club-collection/",
+    "pubDate": "Wed, 16 Dec 2026 15:17:16 GMT",
+    "blog_name": "WordPress.org News",
+    "image_url": "https://i0.wp.com/wordpress.org/news/files/2026/12/wp-ski-banner.png?resize=1024%2C331&ssl=1",
+    "summary": "The new WordPress Ski Club collection is available at WordPress Mercantile. Enjoy free shipping on orders over $50 USD through Sunday, December 20, 2026, wherever we ship. It\u2019s been a year of..."
+  },
+  {
     "title": "WordCamp India 2027 is Coming to Ahmedabad",
     "link": "https://wordpress.org/news/2026/12/wc-india-coming-to-ahmedabad/",
     "pubDate": "Tue, 15 Dec 2026 16:56:21 GMT",
     "blog_name": "WordPress.org News",
     "image_url": "https://i0.wp.com/wordpress.org/news/files/2026/12/Untitled-Design-10.jpg?resize=1024%2C576&ssl=1",
     "summary": "Kem Cho, WordPress Community! Ahmedabad, Gujarat, will host WordCamp India 2027, marking the very first edition of WordCamp India as a flagship event. The local team is planning for November 2027...."
-  },
-  {
-    "title": "2026 at Pressable: A Year in Review",
-    "link": "https://pressable.com/blog/2026-at-pressable-a-year-in-review/",
-    "pubDate": "Tue, 15 Dec 2026 14:00:00 GMT",
-    "blog_name": "Pressable",
-    "image_url": "https://placehold.co/800x400/cccccc/666666?text=No+Image",
-    "summary": "2026 was a big year at Pressable. We shipped more than 70 updates to MyPressable, launched Pressable MCP, and rebuilt a lot of the tools you use every day to manage your sites. Before we [\u2026] The post..."
   },
   {
     "title": "Is Kinsta good for small e-commerce businesses? What store owners need to know",
@@ -464,6 +464,14 @@
     "summary": "WordPress.com now lets you give each person, pipeline, and AI agent its own SSH key, so you can revoke one without touching anyone else\u2019s access."
   },
   {
+    "title": "What Does an AI-Ready WordPress Agency Actually Look Like?",
+    "link": "https://rocket.net/blog/ai-ready-wordpress-agency/",
+    "pubDate": "Tue, 17 Nov 2026 17:18:24 GMT",
+    "blog_name": "Rocket.net",
+    "image_url": "https://placehold.co/800x400/cccccc/666666?text=No+Image",
+    "summary": "AI-ready means control, evidence, and economics. Limited permissions, proof of what happened, and time saved that beats the cost of review, upkeep, and recovery."
+  },
+  {
     "title": "WordPress 7.2 Release Candidate 1",
     "link": "https://wordpress.org/news/2026/11/wordpress-7-2-release-candidate-1/",
     "pubDate": "Tue, 17 Nov 2026 16:04:13 GMT",
@@ -486,13 +494,5 @@
     "blog_name": "Pantheon",
     "image_url": "https://placehold.co/800x400/cccccc/666666?text=No+Image",
     "summary": "Meaningful human involvement gives reviewers context, questions and a way to intervene as AI does its work."
-  },
-  {
-    "title": "4 AI Readiness Findings Every Marketing Leader Should Know",
-    "link": "https://wpvip.com/blog/ai-readiness-content-operations/",
-    "pubDate": "Mon, 16 Nov 2026 14:54:14 GMT",
-    "blog_name": "WordPress VIP",
-    "image_url": "https://placehold.co/800x400/cccccc/666666?text=No+Image",
-    "summary": "New research from WordPress VIP and Human Made shows the gaps between pilots and full-scale deployment."
   }
 ]

@@ -1,5 +1,29 @@
 [
   {
+    "title": "Why faster AI development makes reliable WordPress infrastructure more important",
+    "link": "https://kinsta.com/blog/wordpress-hosting-ai-development/",
+    "pubDate": "Thu, 17 Dec 2026 13:45:22 GMT",
+    "blog_name": "Kinsta",
+    "image_url": "https://kinsta.com/wp-content/uploads/2026/12/why-faster-ai-development-makes-reliable-wordpress-infrastructure-more-important.png",
+    "summary": "Featured image for Why faster AI development makes reliable WordPress infrastructure more important"
+  },
+  {
+    "title": "Sign In to WordPress.com with Claude",
+    "link": "https://wordpress.com/blog/2026/12/16/sign-in-with-claude/",
+    "pubDate": "Wed, 16 Dec 2026 23:26:46 GMT",
+    "blog_name": "WordPress.com",
+    "image_url": "https://en.blog.wordpress.com/wp-content/uploads/2026/12/sign-in-to-wordpress.com-with-claude.png",
+    "summary": "One less password to remember. You can now use your Claude account to create a WordPress.com account or log in to an existing one."
+  },
+  {
+    "title": "WordPress Studio 2.7: Edit Your Live Site",
+    "link": "https://wordpress.com/blog/2026/12/16/wordpress-studio-2-7/",
+    "pubDate": "Wed, 16 Dec 2026 22:31:07 GMT",
+    "blog_name": "WordPress.com",
+    "image_url": "https://en.blog.wordpress.com/wp-content/uploads/2026/12/wordpress-studio-2-7-featured.png",
+    "summary": "WordPress Studio 2.7 lets the agent work directly on your live WordPress site. Here's what's new, and what you may have missed this fall."
+  },
+  {
     "title": "The WordPress Ski Club Collection Is Now Available",
     "link": "https://wordpress.org/news/2026/12/wp-ski-club-collection/",
     "pubDate": "Wed, 16 Dec 2026 15:17:16 GMT",
@@ -14,6 +38,14 @@
     "blog_name": "WordPress.org News",
     "image_url": "https://i0.wp.com/wordpress.org/news/files/2026/12/Untitled-Design-10.jpg?resize=1024%2C576&ssl=1",
     "summary": "Kem Cho, WordPress Community! Ahmedabad, Gujarat, will host WordCamp India 2027, marking the very first edition of WordCamp India as a flagship event. The local team is planning for November 2027...."
+  },
+  {
+    "title": "2026 at Pressable: A Year in Review",
+    "link": "https://pressable.com/blog/2026-at-pressable-a-year-in-review/",
+    "pubDate": "Tue, 15 Dec 2026 14:00:00 GMT",
+    "blog_name": "Pressable",
+    "image_url": "https://placehold.co/800x400/cccccc/666666?text=No+Image",
+    "summary": "2026 was a big year at Pressable. We shipped more than 70 updates to MyPressable, launched Pressable MCP, and rebuilt a lot of the tools you use every day to manage your sites. Before we [\u2026] The post..."
   },
   {
     "title": "Is Kinsta good for small e-commerce businesses? What store owners need to know",
@@ -118,14 +150,6 @@
     "blog_name": "Kinsta",
     "image_url": "https://kinsta.com/wp-content/uploads/2026/12/the-teams-winning-with-ai-arent-the-ones-using-the-most-ai.png",
     "summary": "Featured image for The teams winning with AI aren\u2019t the ones using the most AI"
-  },
-  {
-    "title": "PHP 8.6 benchmarks: The state of PHP performance across 13 CMSs and frameworks",
-    "link": "https://kinsta.com/blog/php-benchmarks/",
-    "pubDate": "Thu, 10 Dec 2026 05:52:12 GMT",
-    "blog_name": "Kinsta",
-    "image_url": "https://kinsta.com/wp-content/uploads/2025/12/2026-php-benchmarks.png",
-    "summary": "Featured image for PHP 8.6 benchmarks: The state of PHP performance across 13 CMSs and frameworks"
   },
   {
     "title": "Gift a Website to the Dreamer in Your Life",
@@ -256,14 +280,6 @@
     "summary": "Update Square for WooCommerce to 5.5.4 or 5.4.4 for an important security fix."
   },
   {
-    "title": "Silo Author Hugh Howey on Building Worlds at the Edge of Civilization",
-    "link": "https://wordpress.com/blog/2026/12/01/hugh-howey/",
-    "pubDate": "Tue, 01 Dec 2026 19:16:47 GMT",
-    "blog_name": "WordPress.com",
-    "image_url": "https://en.blog.wordpress.com/wp-content/uploads/2026/12/silo-author-hugh-howey-on-building-worlds-at-the-edge-of-civilization.png",
-    "summary": "From the yachts that inspired Wool to the writing app he built himself, Hugh Howey explains why he keeps doing things his own way."
-  },
-  {
     "title": "WooCommerce 11.4: What\u2019s coming for developers",
     "link": "https://developer.woocommerce.com/2026/12/01/woocommerce-11-4-pre-release/",
     "pubDate": "Tue, 01 Dec 2026 19:03:22 GMT",
@@ -310,14 +326,6 @@
     "blog_name": "WooCommerce",
     "image_url": "https://placehold.co/800x400/cccccc/666666?text=No+Image",
     "summary": "Learn how to choose a payment gateway for your ecommerce store by comparing processing fees, payment methods, payout timelines, and everyday management tools."
-  },
-  {
-    "title": "Build a Site That Grows With You",
-    "link": "https://wordpress.com/blog/2026/11/27/black-friday-2026/",
-    "pubDate": "Fri, 27 Nov 2026 07:30:00 GMT",
-    "blog_name": "WordPress.com",
-    "image_url": "https://en.blog.wordpress.com/wp-content/uploads/2026/10/10-black-friday-ideas-for-small-businesses-that-go-beyond-discounts.png",
-    "summary": "Give your next big idea a home. Discover new ways to build, manage, and grow your website."
   },
   {
     "title": "Next.js 15 Support Ends Soon: Your Guide to Moving to v16 Without a Headache",
@@ -478,21 +486,5 @@
     "blog_name": "WordPress.org News",
     "image_url": "https://placehold.co/800x400/cccccc/666666?text=No+Image",
     "summary": "The first Release Candidate (\u201cRC1\u201d) for WordPress 7.2 is ready for download and testing! This version of the WordPress software is still under development. Please do not install, run, or test this..."
-  },
-  {
-    "title": "Control Traffic Before It Reaches Your Site with Edge Rules",
-    "link": "https://pressable.com/blog/control-traffic-before-it-reaches-your-site-with-edge-rules/",
-    "pubDate": "Tue, 17 Nov 2026 14:00:00 GMT",
-    "blog_name": "Pressable",
-    "image_url": "https://placehold.co/800x400/cccccc/666666?text=No+Image",
-    "summary": "Restricting WordPress admin to your office IP, blocking traffic from a country you don\u2019t sell to, keeping AI crawlers off your content, or redirecting an old URL used to mean opening a support ticket..."
-  },
-  {
-    "title": "No One Asks a Thermostat to Show Its Work. AI Agents Should.",
-    "link": "https://pantheon.io/blog/no-one-asks-thermostat-show-its-work-ai-agents-should",
-    "pubDate": "Tue, 17 Nov 2026 00:21:15 GMT",
-    "blog_name": "Pantheon",
-    "image_url": "https://placehold.co/800x400/cccccc/666666?text=No+Image",
-    "summary": "Meaningful human involvement gives reviewers context, questions and a way to intervene as AI does its work."
   }
 ]

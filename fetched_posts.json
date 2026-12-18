@@ -1,5 +1,45 @@
 [
   {
+    "title": "Why your store\u2019s PHP version matters (and how to check it)",
+    "link": "https://woocommerce.com/posts/woocommerce-php-version/",
+    "pubDate": "Thu, 17 Dec 2026 23:49:23 GMT",
+    "blog_name": "WooCommerce",
+    "image_url": "https://placehold.co/800x400/cccccc/666666?text=No+Image",
+    "summary": "Keep your WooCommerce store running smoothly with the latest PHP versions. Here's how to check and update your ecommerce website."
+  },
+  {
+    "title": "Students Can Now Get a Professional WordPress.com Plan for Less",
+    "link": "https://wordpress.com/blog/2026/12/17/wordpress-student-plan-self-serve/",
+    "pubDate": "Thu, 17 Dec 2026 22:12:53 GMT",
+    "blog_name": "WordPress.com",
+    "image_url": "https://en.blog.wordpress.com/wp-content/uploads/2026/12/students-can-now-get-a-professional-wordpress.com-plan-for-less.png",
+    "summary": "Students with an eligible school email can now sign up for the WordPress.com Student Plan themselves\u2014no teacher application needed."
+  },
+  {
+    "title": "WooCommerce 11.4.1 Release Notes",
+    "link": "https://developer.woocommerce.com/2026/12/17/woocommerce-11-4-1/",
+    "pubDate": "Thu, 17 Dec 2026 17:22:06 GMT",
+    "blog_name": "WooCommerce Developer",
+    "image_url": "https://placehold.co/800x400/cccccc/666666?text=No+Image",
+    "summary": "WooCommerce 11.4.1 is the first stable release of the 11.4 cycle."
+  },
+  {
+    "title": "WooCommerce 11.4 Release Notes",
+    "link": "https://developer.woocommerce.com/2026/12/17/woocommerce-11-4-release-notes/",
+    "pubDate": "Thu, 17 Dec 2026 17:21:42 GMT",
+    "blog_name": "WooCommerce Developer",
+    "image_url": "https://developer.woocommerce.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-15-at-11.10.25-AM.png",
+    "summary": "WooCommerce 11.4 expands MCP coverage, adds agentic commerce readiness tools, and improves Product Collections and filters."
+  },
+  {
+    "title": "WordPress Browser Extension Now Available for Firefox",
+    "link": "https://wordpress.org/news/2026/12/wp-browser-extension-firefox/",
+    "pubDate": "Thu, 17 Dec 2026 17:11:19 GMT",
+    "blog_name": "WordPress.org News",
+    "image_url": "https://i0.wp.com/wordpress.org/news/files/2026/12/firefox-newsroom-cropped.png?resize=1024%2C703&ssl=1",
+    "summary": "The official WordPress Browser Extension is now available for Firefox on desktop through Firefox Add-ons. It joins the versions released in August for Google Chrome and Chromium-based browsers in the..."
+  },
+  {
     "title": "Why faster AI development makes reliable WordPress infrastructure more important",
     "link": "https://kinsta.com/blog/wordpress-hosting-ai-development/",
     "pubDate": "Thu, 17 Dec 2026 13:45:22 GMT",
@@ -32,6 +72,22 @@
     "summary": "The new WordPress Ski Club collection is available at WordPress Mercantile. Enjoy free shipping on orders over $50 USD through Sunday, December 20, 2026, wherever we ship. It\u2019s been a year of..."
   },
   {
+    "title": "Your Agency Doesn\u2019t Need More Clients. It Needs More Revenue Per Client.",
+    "link": "https://rocket.net/blog/your-agency-doesnt-need-more-clients-it-needs-more-revenue-per-client/",
+    "pubDate": "Tue, 15 Dec 2026 20:17:03 GMT",
+    "blog_name": "Rocket.net",
+    "image_url": "https://placehold.co/800x400/cccccc/666666?text=No+Image",
+    "summary": "The ratio of revenue to clients isn\u2019t always proportional. Maybe you don\u2019t need more clients. Maybe you need more revenue per client."
+  },
+  {
+    "title": "Before you migrate: how IntellRocket diagnoses what\u2019s really broken",
+    "link": "https://automattic.com/for-agencies/blog/intellrocket-wordpress-woocommerce-automattic-for-agencies/",
+    "pubDate": "Tue, 15 Dec 2026 18:22:03 GMT",
+    "blog_name": "Automattic for Agencies",
+    "image_url": "https://automattic.com/wp-content/uploads/2026/12/a4a-blog-cover-j00lkc7g.png",
+    "summary": "When a client\u2019s site breaks down, the easy answer is to switch platforms. IntellRocket has spent a decade asking a harder question first: is the platform really the problem, or has the setup been..."
+  },
+  {
     "title": "WordCamp India 2027 is Coming to Ahmedabad",
     "link": "https://wordpress.org/news/2026/12/wc-india-coming-to-ahmedabad/",
     "pubDate": "Tue, 15 Dec 2026 16:56:21 GMT",
@@ -60,7 +116,7 @@
     "link": "https://wordpress.com/blog/2026/12/15/wordpress-7-2-vince/",
     "pubDate": "Tue, 15 Dec 2026 02:31:01 GMT",
     "blog_name": "WordPress.com",
-    "image_url": "https://en.blog.wordpress.com/wp-content/uploads/2026/12/wordpress-7-2-highlight-grid-header.webp",
+    "image_url": "https://en.blog.wordpress.com/wp-content/uploads/2026/12/wordpress-7.2-is-here-features-worth-trying-first.png",
     "summary": "Try the new theme in two different lights, give your photos more room on a phone, and see where a little trick from 2007 takes you."
   },
   {
@@ -144,6 +200,14 @@
     "summary": "Your site\u2019s colors and fonts can now carry through to your newsletter, with automatic matching for block themes and options to customize."
   },
   {
+    "title": "Introducing Domain Registration and Transfers at Rocket.net",
+    "link": "https://rocket.net/blog/introducing-domain-registration-and-transfers-at-rocket-net/",
+    "pubDate": "Thu, 10 Dec 2026 14:34:53 GMT",
+    "blog_name": "Rocket.net",
+    "image_url": "https://placehold.co/800x400/cccccc/666666?text=No+Image",
+    "summary": "Rocket.net customers can now register new domains and transfer existing ones with ease inside their account."
+  },
+  {
     "title": "The teams winning with AI aren\u2019t the ones using the most AI",
     "link": "https://kinsta.com/blog/ai-workflows-for-agencies/",
     "pubDate": "Thu, 10 Dec 2026 13:15:07 GMT",
@@ -224,6 +288,14 @@
     "summary": "Considering selling online courses? Learn how to define student outcomes, choose a business model, and sell courses with WooCommerce."
   },
   {
+    "title": "The Bus-Factor Test for WordPress Agencies",
+    "link": "https://rocket.net/blog/the-bus-factor-test-for-wordpress-agencies/",
+    "pubDate": "Fri, 04 Dec 2026 15:07:57 GMT",
+    "blog_name": "Rocket.net",
+    "image_url": "https://placehold.co/800x400/cccccc/666666?text=No+Image",
+    "summary": "Imagine your lead developer is away for two weeks. Bus trip to Aspen. Then, a client's website goes down, what does your WordPress agency do?"
+  },
+  {
     "title": "WordPress MCP Is Now Free on Every WordPress.com Plan",
     "link": "https://wordpress.com/blog/2026/12/04/free-wordpress-mcp/",
     "pubDate": "Fri, 04 Dec 2026 00:01:00 GMT",
@@ -264,20 +336,20 @@
     "summary": "AI-created websites are fast and exciting to launch. For those who need a more powerful solution, WordPress is still the most robust content management system for digital publishers. Automattic has..."
   },
   {
-    "title": "WordPress.com Changelog: New Block Editor Controls, Legacy Contact and Support From Your AI",
-    "link": "https://wordpress.com/blog/2026/12/02/changelog-legacy-contact-layouts/",
-    "pubDate": "Wed, 02 Dec 2026 21:56:08 GMT",
-    "blog_name": "WordPress.com",
-    "image_url": "https://en.blog.wordpress.com/wp-content/uploads/2026/12/changelog-dec-1-blog-header403x.jpg",
-    "summary": "Legacy contacts, new layout controls, and WordPress.com support from your AI lead this round of updates."
-  },
-  {
     "title": "Security fix for Square for WooCommerce: update to 5.5.4 or 5.4.4",
     "link": "https://developer.woocommerce.com/2026/12/02/security-fix-square/",
     "pubDate": "Wed, 02 Dec 2026 20:46:27 GMT",
     "blog_name": "WooCommerce Developer",
     "image_url": "https://placehold.co/800x400/cccccc/666666?text=No+Image",
     "summary": "Update Square for WooCommerce to 5.5.4 or 5.4.4 for an important security fix."
+  },
+  {
+    "title": "How Many Stylesheets Does Your Site Actually Need? A CSS Nerd Thread Says \u201cIt\u2019s Complicated.\u201d",
+    "link": "https://rocket.net/blog/how-many-stylesheets-does-your-site-actually-need/",
+    "pubDate": "Wed, 02 Dec 2026 20:01:57 GMT",
+    "blog_name": "Rocket.net",
+    "image_url": "https://placehold.co/800x400/cccccc/666666?text=No+Image",
+    "summary": "One stylesheet feels like the tidy, correct answer. The whole point of CSS was to separate style from structure, so why would you split the style layer into pieces?"
   },
   {
     "title": "WooCommerce 11.4: What\u2019s coming for developers",
@@ -384,6 +456,14 @@
     "summary": "From July through September 2026, the WordPress Community organized 39 events with the financial support of the project\u2019s five Global Partners: Jetpack, WordPress.com, WooCommerce, Bluehost, and..."
   },
   {
+    "title": "The Hidden Cost of Heavy WordPress Plugins (And Why Your Host Isn\u2019t Always the Problem)",
+    "link": "https://rocket.net/blog/the-hidden-cost-of-heavy-wordpress-plugins/",
+    "pubDate": "Fri, 20 Nov 2026 14:15:00 GMT",
+    "blog_name": "Rocket.net",
+    "image_url": "https://placehold.co/800x400/cccccc/666666?text=No+Image",
+    "summary": "Heavy WordPress plugins cost more than security issues and slow page loading. They also consume resources, like processing."
+  },
+  {
     "title": "WordPress Credits Boost Translation",
     "link": "https://wordpress.org/news/2026/11/wp-credits-boost-translation/",
     "pubDate": "Fri, 20 Nov 2026 13:48:10 GMT",
@@ -462,29 +542,5 @@
     "blog_name": "Pantheon",
     "image_url": "https://placehold.co/800x400/cccccc/666666?text=No+Image",
     "summary": "Why vendor security is a marketing issue: learn how to balance speed and digital safety by monitoring your live website stack."
-  },
-  {
-    "title": "Give Every Teammate, Pipeline, and AI Agent Its Own SSH Key",
-    "link": "https://automattic.com/for-agencies/blog/wordpress-com-multiple-ssh-keys/",
-    "pubDate": "Wed, 18 Nov 2026 13:36:42 GMT",
-    "blog_name": "Automattic for Agencies",
-    "image_url": "https://automattic.com/wp-content/uploads/2026/11/understanding-your-wordpress-agent-usage_header_2350x1480-4.webp",
-    "summary": "WordPress.com now lets you give each person, pipeline, and AI agent its own SSH key, so you can revoke one without touching anyone else\u2019s access."
-  },
-  {
-    "title": "What Does an AI-Ready WordPress Agency Actually Look Like?",
-    "link": "https://rocket.net/blog/ai-ready-wordpress-agency/",
-    "pubDate": "Tue, 17 Nov 2026 17:18:24 GMT",
-    "blog_name": "Rocket.net",
-    "image_url": "https://placehold.co/800x400/cccccc/666666?text=No+Image",
-    "summary": "AI-ready means control, evidence, and economics. Limited permissions, proof of what happened, and time saved that beats the cost of review, upkeep, and recovery."
-  },
-  {
-    "title": "WordPress 7.2 Release Candidate 1",
-    "link": "https://wordpress.org/news/2026/11/wordpress-7-2-release-candidate-1/",
-    "pubDate": "Tue, 17 Nov 2026 16:04:13 GMT",
-    "blog_name": "WordPress.org News",
-    "image_url": "https://placehold.co/800x400/cccccc/666666?text=No+Image",
-    "summary": "The first Release Candidate (\u201cRC1\u201d) for WordPress 7.2 is ready for download and testing! This version of the WordPress software is still under development. Please do not install, run, or test this..."
   }
 ]

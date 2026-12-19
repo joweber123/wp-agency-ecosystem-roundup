@@ -1,5 +1,21 @@
 [
   {
+    "title": "What\u2019s new in WooCommerce 11.4: Open your store to AI shoppers",
+    "link": "https://woocommerce.com/posts/woocommerce-11-4/",
+    "pubDate": "Fri, 18 Dec 2026 21:12:31 GMT",
+    "blog_name": "WooCommerce",
+    "image_url": "https://placehold.co/800x400/cccccc/666666?text=No+Image",
+    "summary": "From agentic commerce updates to new product filtering capabilities, there's much to be excited about in WooCommerce 11.4. Here\u2019s what merchants need to know."
+  },
+  {
+    "title": "New Year, New You: Set Your Sites Up for Success in 2027",
+    "link": "https://pantheon.io/blog/upgrade-next-generation-global-cdn",
+    "pubDate": "Fri, 18 Dec 2026 21:02:22 GMT",
+    "blog_name": "Pantheon",
+    "image_url": "https://placehold.co/800x400/cccccc/666666?text=No+Image",
+    "summary": "Pantheon is moving every site to the next-generation Global CDN. See what changes, how to approve your automation, and how to upgrade by March 31, 2027."
+  },
+  {
     "title": "Why your store\u2019s PHP version matters (and how to check it)",
     "link": "https://woocommerce.com/posts/woocommerce-php-version/",
     "pubDate": "Thu, 17 Dec 2026 23:49:23 GMT",
@@ -502,45 +518,5 @@
     "blog_name": "WooCommerce Developer",
     "image_url": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f4c5.png",
     "summary": "Join us for a live panel on how AI is changing fraud and security for WooCommerce stores, from card testing and account takeovers to AI-assisted defense."
-  },
-  {
-    "title": "Headless Beyond the Hype: How americaneagle.com and Planeteria Make Decoupling Work",
-    "link": "https://pantheon.io/blog/headless-beyond-hype-how-americaneaglecom-and-planeteria-make-decoupling-work",
-    "pubDate": "Thu, 19 Nov 2026 00:02:01 GMT",
-    "blog_name": "Pantheon",
-    "image_url": "https://placehold.co/800x400/cccccc/666666?text=No+Image",
-    "summary": "The real test for headless is whether your team can preserve editorial continuity, coordinate releases, and recover when the architecture get complicated."
-  },
-  {
-    "title": "How to build ecommerce buyer personas that guide better decisions",
-    "link": "https://woocommerce.com/posts/example-buyer-personas-online-store/",
-    "pubDate": "Wed, 18 Nov 2026 23:48:27 GMT",
-    "blog_name": "WooCommerce",
-    "image_url": "https://placehold.co/800x400/cccccc/666666?text=No+Image",
-    "summary": "How much do you really know about your customers? Learn why buyer personas are the foundation of your business & how to create your own in just four steps."
-  },
-  {
-    "title": "Turn a prospect\u2019s homepage into your next winning pitch",
-    "link": "https://automattic.com/for-agencies/blog/turn-a-prospects-homepage-into-your-next-winning-pitch/",
-    "pubDate": "Wed, 18 Nov 2026 22:14:25 GMT",
-    "blog_name": "Automattic for Agencies",
-    "image_url": "https://automattic.com/wp-content/uploads/2026/11/featured-prospect-reports-v2-web.jpg",
-    "summary": "Whether it\u2019s a neighborhood restaurant, a national law firm, or a boutique online shop, every business homepage now has two audiences to convince if it wants to win more business. A first-time..."
-  },
-  {
-    "title": "WordPress 7.1.5 Release",
-    "link": "https://wordpress.org/news/2026/11/wordpress-7-1-5-release/",
-    "pubDate": "Wed, 18 Nov 2026 17:08:59 GMT",
-    "blog_name": "WordPress.org News",
-    "image_url": "https://placehold.co/800x400/cccccc/666666?text=No+Image",
-    "summary": "This security release features fixes for multiple issues. Because this is a security release, it is recommended that you update your sites immediately. You can download WordPress 7.1.5 from..."
-  },
-  {
-    "title": "The Optimizely Incident Is a CMO Problem",
-    "link": "https://pantheon.io/blog/optimizely-incident-cmo-problem",
-    "pubDate": "Wed, 18 Nov 2026 16:26:32 GMT",
-    "blog_name": "Pantheon",
-    "image_url": "https://placehold.co/800x400/cccccc/666666?text=No+Image",
-    "summary": "Why vendor security is a marketing issue: learn how to balance speed and digital safety by monitoring your live website stack."
   }
 ]

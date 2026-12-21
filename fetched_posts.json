@@ -16,6 +16,14 @@
     "summary": "Pantheon is moving every site to the next-generation Global CDN. See what changes, how to approve your automation, and how to upgrade by March 31, 2027."
   },
   {
+    "title": "WordPress.com Changelog: WordPress 7.2, Studio 2.7, and Claude Sign-In",
+    "link": "https://wordpress.com/blog/2026/12/18/changelog-wordpress-7-2/",
+    "pubDate": "Fri, 18 Dec 2026 16:20:00 GMT",
+    "blog_name": "WordPress.com",
+    "image_url": "https://en.blog.wordpress.com/wp-content/uploads/2026/12/wordpress-com-changelog-wordpress-7-2-sign-in-with-claude.jpg",
+    "summary": "WordPress 7.2 is live on every WordPress.com site. You can also sign in with Claude, gift a website, and connect your AI tools for free on any plan."
+  },
+  {
     "title": "Why your store\u2019s PHP version matters (and how to check it)",
     "link": "https://woocommerce.com/posts/woocommerce-php-version/",
     "pubDate": "Thu, 17 Dec 2026 23:49:23 GMT",
@@ -312,14 +320,6 @@
     "summary": "Imagine your lead developer is away for two weeks. Bus trip to Aspen. Then, a client's website goes down, what does your WordPress agency do?"
   },
   {
-    "title": "WordPress MCP Is Now Free on Every WordPress.com Plan",
-    "link": "https://wordpress.com/blog/2026/12/04/free-wordpress-mcp/",
-    "pubDate": "Fri, 04 Dec 2026 00:01:00 GMT",
-    "blog_name": "WordPress.com",
-    "image_url": "https://en.blog.wordpress.com/wp-content/uploads/2026/12/wordpress-mcp-is-now-free-on-every-wordpress.com_.png",
-    "summary": "Keep working on your site with the AI you already use. The connection is free on every WordPress.com plan."
-  },
-  {
     "title": "The AI Realist\u2019s Take on Cybersecurity",
     "link": "https://pantheon.io/blog/ai-realists-take-cybersecurity",
     "pubDate": "Thu, 03 Dec 2026 17:52:42 GMT",
@@ -454,21 +454,5 @@
     "blog_name": "WordPress.org News",
     "image_url": "https://placehold.co/800x400/cccccc/666666?text=No+Image",
     "summary": "On December 8, 2026, at 16:00 UTC, contributors to WordPress 7.2 will livestream the release, and you\u2019re invited. Expect demos of what\u2019s new and time to hear from the contributors themselves. Anyone..."
-  },
-  {
-    "title": "How to Ship Websites Faster Without Chasing New Coding Models",
-    "link": "https://pantheon.io/blog/how-ship-websites-faster-without-chasing-new-coding-models",
-    "pubDate": "Fri, 20 Nov 2026 21:45:09 GMT",
-    "blog_name": "Pantheon",
-    "image_url": "https://placehold.co/800x400/cccccc/666666?text=No+Image",
-    "summary": "Stop chasing frontier AI models. Learn how codebase standards, Next.js kits and unified platforms can fix your software delivery bottlenecks."
-  },
-  {
-    "title": "Global Partners Across the Third Quarter of the 2026",
-    "link": "https://wordpress.org/news/2026/11/global-partners-third-quarter-2026/",
-    "pubDate": "Fri, 20 Nov 2026 17:17:24 GMT",
-    "blog_name": "WordPress.org News",
-    "image_url": "https://i0.wp.com/wordpress.org/news/files/2026/11/G35LxFbWcAAWjyl-scaled-1-1024x771.jpeg?ssl=1",
-    "summary": "From July through September 2026, the WordPress Community organized 39 events with the financial support of the project\u2019s five Global Partners: Jetpack, WordPress.com, WooCommerce, Bluehost, and..."
   }
 ]

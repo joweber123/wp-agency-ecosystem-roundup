@@ -1,5 +1,21 @@
 [
   {
+    "title": "WooCommerce Subscriptions 9.6.0: New tools for the UK\u2019s subscription rules",
+    "link": "https://developer.woocommerce.com/2026/12/24/wc-subscriptions-9-6-0-uk-rules/",
+    "pubDate": "Thu, 24 Dec 2026 15:13:13 GMT",
+    "blog_name": "WooCommerce Developer",
+    "image_url": "https://developer.woocommerce.com/wp-content/uploads/sites/2/2026/12/image-c0524b06.png?w=700",
+    "summary": "WooCommerce Subscriptions 9.6.0 updates renewal reminders for all stores and adds an optional UK cooling-off notice ahead of Jan 1, 2027 rules. Override email templates or filter reminder timing?..."
+  },
+  {
+    "title": "Awesome Site Day: Our Picks From 100+ Automattician Designs",
+    "link": "https://wordpress.com/blog/2026/12/24/awesome-site-day-website-examples/",
+    "pubDate": "Thu, 24 Dec 2026 00:10:54 GMT",
+    "blog_name": "WordPress.com",
+    "image_url": "https://en.blog.wordpress.com/wp-content/uploads/2026/12/awesome-site-day-our-picks-from-100-automattician-designs.png",
+    "summary": "We set aside a Friday to work on our own websites. Now you can build a robot, try your hand at juggling, and take a trip through Bhutan without leaving your desk."
+  },
+  {
     "title": "Celebrate What You\u2019ve Built on WordPress.com, by the Numbers",
     "link": "https://wordpress.com/blog/2026/12/23/website-year-review/",
     "pubDate": "Wed, 23 Dec 2026 00:28:26 GMT",
@@ -272,14 +288,6 @@
     "summary": "Rocket.net customers can now register new domains and transfer existing ones with ease inside their account."
   },
   {
-    "title": "Gift a Website to the Dreamer in Your Life",
-    "link": "https://wordpress.com/blog/2026/12/09/gift-a-website/",
-    "pubDate": "Wed, 09 Dec 2026 22:56:30 GMT",
-    "blog_name": "WordPress.com",
-    "image_url": "https://en.blog.wordpress.com/wp-content/uploads/2026/12/gift-a-website-to-the-dreamer-in-your-life.png",
-    "summary": "They have the idea. Give them a year of WordPress.com to help them get started."
-  },
-  {
     "title": "Why Certification Is Becoming Table Stakes for WordPress Agencies",
     "link": "https://automattic.com/for-agencies/blog/why-certification-is-becoming-table-stakes-for-wordpress-agencies/",
     "pubDate": "Wed, 09 Dec 2026 20:51:08 GMT",
@@ -446,37 +454,5 @@
     "blog_name": "Pantheon",
     "image_url": "https://placehold.co/800x400/cccccc/666666?text=No+Image",
     "summary": "Learn how to upgrade your applications to Next.js 16 smoothly using official migration tooling and Pantheon's platform."
-  },
-  {
-    "title": "WordPress 7.2 Release Candidate 3",
-    "link": "https://wordpress.org/news/2026/11/wordpress-7-2-release-candidate-3/",
-    "pubDate": "Tue, 24 Nov 2026 15:53:15 GMT",
-    "blog_name": "WordPress.org News",
-    "image_url": "https://placehold.co/800x400/cccccc/666666?text=No+Image",
-    "summary": "Release Candidate 3 (\u201cRC3\u201d) for WordPress 7.2 is ready for download and testing! This version of the WordPress software is still under development. Please do not install, run, or test this version of..."
-  },
-  {
-    "title": "Is the WordPress MCP server slow? I timed 160 calls on my own site.",
-    "link": "https://jetpack.com/resources/is-the-wordpress-mcp-server-slow-i-timed-160-calls-on-my-own-site/",
-    "pubDate": "Tue, 24 Nov 2026 02:10:35 GMT",
-    "blog_name": "Jetpack",
-    "image_url": "https://jetpack.com/wp-content/uploads/2026/11/jetpack-is-the-wordpress-mcp-server-slow-blog-1680x964402x-1.png",
-    "summary": "I asked ChatGPT and Claude if Jetpack\u2019s MCP server is slow. Both said yes, and both pointed to the same test, one that put five everyday tasks at 11 minutes. That didn\u2019t match what I see on my own..."
-  },
-  {
-    "title": "The 2026 WooCommerce holiday gift guide",
-    "link": "https://woocommerce.com/posts/2026-woocommerce-holiday-gift-guide/",
-    "pubDate": "Mon, 23 Nov 2026 20:36:25 GMT",
-    "blog_name": "WooCommerce",
-    "image_url": "https://placehold.co/800x400/cccccc/666666?text=No+Image",
-    "summary": "Unique, fun gift ideas for friends, family, or yourself! 'Tis the season to celebrate some of the amazing stores on WooCommerce."
-  },
-  {
-    "title": "Join the WordPress 7.2 Release Celebration Livestream",
-    "link": "https://wordpress.org/news/2026/11/7-2-release-celebration/",
-    "pubDate": "Mon, 23 Nov 2026 19:06:10 GMT",
-    "blog_name": "WordPress.org News",
-    "image_url": "https://placehold.co/800x400/cccccc/666666?text=No+Image",
-    "summary": "On December 8, 2026, at 16:00 UTC, contributors to WordPress 7.2 will livestream the release, and you\u2019re invited. Expect demos of what\u2019s new and time to hear from the contributors themselves. Anyone..."
   }
 ]

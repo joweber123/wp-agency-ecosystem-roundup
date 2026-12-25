@@ -8,6 +8,14 @@
     "summary": "WooCommerce Subscriptions 9.6.0 updates renewal reminders for all stores and adds an optional UK cooling-off notice ahead of Jan 1, 2027 rules. Override email templates or filter reminder timing?..."
   },
   {
+    "title": "Who protects your small business website? What your hosting provider should handle",
+    "link": "https://kinsta.com/blog/small-business-website-security/",
+    "pubDate": "Thu, 24 Dec 2026 12:00:54 GMT",
+    "blog_name": "Kinsta",
+    "image_url": "https://kinsta.com/wp-content/uploads/2026/12/who-protects-your-small-business-website-what-your-hosting-provider-should-handle-1-1.png",
+    "summary": "Featured image for Who protects your small business website? What your hosting provider should handle"
+  },
+  {
     "title": "Awesome Site Day: Our Picks From 100+ Automattician Designs",
     "link": "https://wordpress.com/blog/2026/12/24/awesome-site-day-website-examples/",
     "pubDate": "Thu, 24 Dec 2026 00:10:54 GMT",
@@ -22,14 +30,6 @@
     "blog_name": "WordPress.com",
     "image_url": "https://en.blog.wordpress.com/wp-content/uploads/2026/12/celebrate-what-youve-built-on-wordpress.com-by-the-numbers.png",
     "summary": "Your website stats have a story to tell. Find out what your readers loved, how your audience grew, and what you could do to grow next year."
-  },
-  {
-    "title": "The Jetpack app on iPhone Duo",
-    "link": "https://jetpack.com/resources/jetpack-app-iphone-duo/",
-    "pubDate": "Tue, 22 Dec 2026 15:55:44 GMT",
-    "blog_name": "Jetpack",
-    "image_url": "https://jetpack.com/wp-content/uploads/2026/12/jetpack-duo-featured-1680x964-1.png",
-    "summary": "The Jetpack app for WordPress fully supports iPhone Duo. Unfold it to see your stats side by side, and fold it to pick up right where you left off."
   },
   {
     "title": "When AI recommends your products, will shoppers trust your store?",
@@ -182,14 +182,6 @@
     "blog_name": "Pressable",
     "image_url": "https://placehold.co/800x400/cccccc/666666?text=No+Image",
     "summary": "2026 was a big year at Pressable. We shipped more than 70 updates to MyPressable, launched Pressable MCP, and rebuilt a lot of the tools you use every day to manage your sites. Before we [\u2026] The post..."
-  },
-  {
-    "title": "Is Kinsta good for small e-commerce businesses? What store owners need to know",
-    "link": "https://kinsta.com/blog/kinsta-for-small-ecommerce-businesses/",
-    "pubDate": "Tue, 15 Dec 2026 13:00:41 GMT",
-    "blog_name": "Kinsta",
-    "image_url": "https://kinsta.com/wp-content/uploads/2026/12/is-kinsta-good-for-small-e-commerce-businesses.png",
-    "summary": "Featured image for Is Kinsta good for small e-commerce businesses? What store owners need to know"
   },
   {
     "title": "WordPress 7.2 Is Here: Features Worth Trying First",
@@ -446,13 +438,5 @@
     "blog_name": "WooCommerce",
     "image_url": "https://placehold.co/800x400/cccccc/666666?text=No+Image",
     "summary": "Learn how to choose a payment gateway for your ecommerce store by comparing processing fees, payment methods, payout timelines, and everyday management tools."
-  },
-  {
-    "title": "Next.js 15 Support Ends Soon: Your Guide to Moving to v16 Without a Headache",
-    "link": "https://pantheon.io/blog/nextjs-15-support-ends-your-guide-moving-v16",
-    "pubDate": "Tue, 24 Nov 2026 21:19:29 GMT",
-    "blog_name": "Pantheon",
-    "image_url": "https://placehold.co/800x400/cccccc/666666?text=No+Image",
-    "summary": "Learn how to upgrade your applications to Next.js 16 smoothly using official migration tooling and Pantheon's platform."
   }
 ]

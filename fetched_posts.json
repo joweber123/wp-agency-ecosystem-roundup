@@ -1,5 +1,29 @@
 [
   {
+    "title": "Rogue, Bug, or Happy Accident? What 1,000 Americans Told Us About AI Agents",
+    "link": "https://pantheon.io/blog/what-1000-americans-told-us-about-ai-agents",
+    "pubDate": "Tue, 29 Dec 2026 23:38:08 GMT",
+    "blog_name": "Pantheon",
+    "image_url": "https://placehold.co/800x400/cccccc/666666?text=No+Image",
+    "summary": "Pantheon asked 1,000 U.S. adults what happens when AI agents act on their behalf. The answers were stranger, funnier, and more useful than we expected."
+  },
+  {
+    "title": "WooCommerce 11.4.2 Release Notes",
+    "link": "https://developer.woocommerce.com/2026/12/29/woocommerce-11-4-2/",
+    "pubDate": "Tue, 29 Dec 2026 18:39:42 GMT",
+    "blog_name": "WooCommerce Developer",
+    "image_url": "https://placehold.co/800x400/cccccc/666666?text=No+Image",
+    "summary": "WooCommerce 11.4.2 strengthens checkout and payment safeguards, improves billing email checks, and includes a database update."
+  },
+  {
+    "title": "Your WordPress content is ready for AI. Is your data architecture?",
+    "link": "https://kinsta.com/blog/semantic-search/",
+    "pubDate": "Tue, 29 Dec 2026 01:00:16 GMT",
+    "blog_name": "Kinsta",
+    "image_url": "https://kinsta.com/wp-content/uploads/2026/12/your-wordpress-content-is-ready-for-ai-is-your-data-architecture.png",
+    "summary": "Featured image for Your WordPress content is ready for AI. Is your data architecture?"
+  },
+  {
     "title": "WooCommerce Subscriptions 9.6.0: New tools for the UK\u2019s subscription rules",
     "link": "https://developer.woocommerce.com/2026/12/24/wc-subscriptions-9-6-0-uk-rules/",
     "pubDate": "Thu, 24 Dec 2026 15:13:13 GMT",
@@ -126,14 +150,6 @@
     "blog_name": "WordPress.org News",
     "image_url": "https://i0.wp.com/wordpress.org/news/files/2026/12/firefox-newsroom-cropped.png?resize=1024%2C703&ssl=1",
     "summary": "The official WordPress Browser Extension is now available for Firefox on desktop through Firefox Add-ons. It joins the versions released in August for Google Chrome and Chromium-based browsers in the..."
-  },
-  {
-    "title": "Why faster AI development makes reliable WordPress infrastructure more important",
-    "link": "https://kinsta.com/blog/wordpress-hosting-ai-development/",
-    "pubDate": "Thu, 17 Dec 2026 13:45:22 GMT",
-    "blog_name": "Kinsta",
-    "image_url": "https://kinsta.com/wp-content/uploads/2026/12/why-faster-ai-development-makes-reliable-wordpress-infrastructure-more-important.png",
-    "summary": "Featured image for Why faster AI development makes reliable WordPress infrastructure more important"
   },
   {
     "title": "Sign In to WordPress.com with Claude",

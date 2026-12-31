@@ -1,5 +1,45 @@
 [
   {
+    "title": "Security update for WooPayments 1.2.0\u201311.3.1",
+    "link": "https://developer.woocommerce.com/2026/12/31/security-update-for-woopayments-2/",
+    "pubDate": "Thu, 31 Dec 2026 09:57:35 GMT",
+    "blog_name": "WooCommerce Developer",
+    "image_url": "https://placehold.co/800x400/cccccc/666666?text=No+Image",
+    "summary": "WooPayments 11.3.2 fixes a security issue affecting versions 1.2.0\u201311.3.1. Update now."
+  },
+  {
+    "title": "What Makes a Web Platform a True Agency Partner?",
+    "link": "https://pantheon.io/blog/what-makes-web-platform-true-agency-partner",
+    "pubDate": "Thu, 31 Dec 2026 00:06:50 GMT",
+    "blog_name": "Pantheon",
+    "image_url": "https://placehold.co/800x400/cccccc/666666?text=No+Image",
+    "summary": "Read an interview with two partners, Alloy and Cellar Door, on why they choose Pantheon: long-tenured teams, zero channel conflict and agency-first tools."
+  },
+  {
+    "title": "Making AI Coding Pay Off: The 2027 Challenge for Engineering Leaders",
+    "link": "https://pantheon.io/blog/making-ai-coding-pay-2027",
+    "pubDate": "Wed, 30 Dec 2026 23:25:41 GMT",
+    "blog_name": "Pantheon",
+    "image_url": "https://placehold.co/800x400/cccccc/666666?text=No+Image",
+    "summary": "Who reviews, secures, and maintains AI-generated code? In 2027, engineering leaders will need to make that hidden work visible."
+  },
+  {
+    "title": "The Three Surfaces AI Is Attacking on Your Website",
+    "link": "https://pantheon.io/blog/three-surfaces-AI-attacking-on-your-website",
+    "pubDate": "Wed, 30 Dec 2026 21:26:55 GMT",
+    "blog_name": "Pantheon",
+    "image_url": "https://placehold.co/800x400/cccccc/666666?text=No+Image",
+    "summary": "Joey Stanford, Pantheon's CISO, explains where AI-powered attacks hit websites and what marketers can do about them"
+  },
+  {
+    "title": "How to Edit Your WordPress.com Site With AI and SSH",
+    "link": "https://wordpress.com/blog/2026/12/30/ai-agent-ssh-access/",
+    "pubDate": "Wed, 30 Dec 2026 19:45:21 GMT",
+    "blog_name": "WordPress.com",
+    "image_url": "https://en.blog.wordpress.com/wp-content/uploads/2026/12/ssh-for-your-ai-agent-featured.jpg",
+    "summary": "Miguel built a photography portfolio. Aaron told a story with 144 dots. See how they used Claude and SSH to put their work online."
+  },
+  {
     "title": "Rogue, Bug, or Happy Accident? What 1,000 Americans Told Us About AI Agents",
     "link": "https://pantheon.io/blog/what-1000-americans-told-us-about-ai-agents",
     "pubDate": "Tue, 29 Dec 2026 23:38:08 GMT",
@@ -288,14 +328,6 @@
     "summary": "WooCommerce 11.3.2 hardens security and introduces better PHP 8.5 compatibility."
   },
   {
-    "title": "Your Newsletter Emails Now Look Like Your Site",
-    "link": "https://wordpress.com/blog/2026/12/10/newsletter-email-design/",
-    "pubDate": "Thu, 10 Dec 2026 15:00:00 GMT",
-    "blog_name": "WordPress.com",
-    "image_url": "https://en.blog.wordpress.com/wp-content/uploads/2026/12/your-newsletter-emails-now-look-like-your-site.png",
-    "summary": "Your site\u2019s colors and fonts can now carry through to your newsletter, with automatic matching for block themes and options to customize."
-  },
-  {
     "title": "Introducing Domain Registration and Transfers at Rocket.net",
     "link": "https://rocket.net/blog/introducing-domain-registration-and-transfers-at-rocket-net/",
     "pubDate": "Thu, 10 Dec 2026 14:34:53 GMT",
@@ -438,21 +470,5 @@
     "blog_name": "Automattic for Agencies",
     "image_url": "https://automattic.com/wp-content/uploads/2026/12/woo-hero-4.webp",
     "summary": "Holiday shoppers are already buying, and checkout is where those carts are won or lost. Here's a quick checklist to confirm your clients are on the latest PayPal Payments for WooCommerce with Pay..."
-  },
-  {
-    "title": "WordPress 7.2 Release Candidate 4",
-    "link": "https://wordpress.org/news/2026/12/wordpress-7-2-release-candidate-4/",
-    "pubDate": "Tue, 01 Dec 2026 15:32:06 GMT",
-    "blog_name": "WordPress.org News",
-    "image_url": "https://placehold.co/800x400/cccccc/666666?text=No+Image",
-    "summary": "This version of the WordPress software is still under development. Please do not install, run, or test this version of WordPress on production or mission-critical websites. Instead, it\u2019s recommended..."
-  },
-  {
-    "title": "November Product Update: Pressable on Zapier, Edge Rules, and Faster Cache Warming",
-    "link": "https://pressable.com/blog/november-product-update-pressable-on-zapier-edge-rules-and-faster-cache-warming/",
-    "pubDate": "Mon, 30 Nov 2026 19:16:59 GMT",
-    "blog_name": "Pressable",
-    "image_url": "https://placehold.co/800x400/cccccc/666666?text=No+Image",
-    "summary": "November brought four updates to MyPressable: a Zapier integration that connects your hosting to the other apps you use, Edge Rules for managing traffic before it reaches WordPress, self-serve Cache..."
   }
 ]

@@ -8,6 +8,14 @@
     "summary": "WooPayments 11.3.2 fixes a security issue affecting versions 1.2.0\u201311.3.1. Update now."
   },
   {
+    "title": "Why AI-powered WordPress search needs human discernment, not just better algorithms",
+    "link": "https://kinsta.com/blog/wordpress-ai-search-human-judgment/",
+    "pubDate": "Thu, 31 Dec 2026 01:30:27 GMT",
+    "blog_name": "Kinsta",
+    "image_url": "https://kinsta.com/wp-content/uploads/2026/12/why-ai-powered-wordpress-search-needs-human-discernment-not-just-better-algorithms.png",
+    "summary": "Featured image for Why AI-powered WordPress search needs human discernment, not just better algorithms"
+  },
+  {
     "title": "What Makes a Web Platform a True Agency Partner?",
     "link": "https://pantheon.io/blog/what-makes-web-platform-true-agency-partner",
     "pubDate": "Thu, 31 Dec 2026 00:06:50 GMT",
@@ -56,6 +64,14 @@
     "summary": "WooCommerce 11.4.2 strengthens checkout and payment safeguards, improves billing email checks, and includes a database update."
   },
   {
+    "title": "What a year! Jetpack\u2019s 2026 in review",
+    "link": "https://jetpack.com/resources/jetpack-2026-year-in-review/",
+    "pubDate": "Tue, 29 Dec 2026 17:30:00 GMT",
+    "blog_name": "Jetpack",
+    "image_url": "https://jetpack.com/wp-content/uploads/2026/12/jetpack-2026-year-in-review-featured.png",
+    "summary": "We made 7,727 changes to Jetpack in 2026, so we turned every one of them into a dot in a video. Here are the highlights, from AI agents and the new Stats to Jetpack SEO."
+  },
+  {
     "title": "Your WordPress content is ready for AI. Is your data architecture?",
     "link": "https://kinsta.com/blog/semantic-search/",
     "pubDate": "Tue, 29 Dec 2026 01:00:16 GMT",
@@ -102,14 +118,6 @@
     "blog_name": "Jetpack",
     "image_url": "https://jetpack.com/wp-content/uploads/2026/12/jetpack-duo-featured-1680x964-1.png",
     "summary": "The Jetpack app for WordPress fully supports iPhone Duo. Unfold it to see your stats side by side, and fold it to pick up right where you left off."
-  },
-  {
-    "title": "When AI recommends your products, will shoppers trust your store?",
-    "link": "https://kinsta.com/blog/ai-product-recommendations/",
-    "pubDate": "Tue, 22 Dec 2026 12:15:19 GMT",
-    "blog_name": "Kinsta",
-    "image_url": "https://kinsta.com/wp-content/uploads/2026/11/when-ai-recommends-your-products-will-shoppers-trust-your-store.png",
-    "summary": "Featured image for When AI recommends your products, will shoppers trust your store?"
   },
   {
     "title": "How Apache Interactive moved more than 20 legacy sites to Pressable with Claude",
@@ -446,29 +454,5 @@
     "blog_name": "Rocket.net",
     "image_url": "https://placehold.co/800x400/cccccc/666666?text=No+Image",
     "summary": "One stylesheet feels like the tidy, correct answer. The whole point of CSS was to separate style from structure, so why would you split the style layer into pieces?"
-  },
-  {
-    "title": "WooCommerce 11.4: What\u2019s coming for developers",
-    "link": "https://developer.woocommerce.com/2026/12/01/woocommerce-11-4-pre-release/",
-    "pubDate": "Tue, 01 Dec 2026 19:03:22 GMT",
-    "blog_name": "WooCommerce Developer",
-    "image_url": "https://developer.woocommerce.com/wp-content/uploads/sites/2/2026/11/woo-11-4-product-filters-editor.png",
-    "summary": "WooCommerce 11.4 is coming soon with new AI readiness features and storefront improvements. Review the highlights, test the beta, and share feedback before the final release."
-  },
-  {
-    "title": "MPN support in WooCommerce 11.4",
-    "link": "https://developer.woocommerce.com/2026/12/01/mpn-in-woocommerce-11-4/",
-    "pubDate": "Tue, 01 Dec 2026 18:23:22 GMT",
-    "blog_name": "WooCommerce Developer",
-    "image_url": "https://placehold.co/800x400/cccccc/666666?text=No+Image",
-    "summary": "WooCommerce 11.4 adds native MPN support; developers should update integrations, fields, metadata handling, structured data, migrations, and compatibility testing before upgrading."
-  },
-  {
-    "title": "Is your clients\u2019 checkout holiday-ready?",
-    "link": "https://automattic.com/for-agencies/blog/paypal-payments-for-woocommerce/",
-    "pubDate": "Tue, 01 Dec 2026 17:13:34 GMT",
-    "blog_name": "Automattic for Agencies",
-    "image_url": "https://automattic.com/wp-content/uploads/2026/12/woo-hero-4.webp",
-    "summary": "Holiday shoppers are already buying, and checkout is where those carts are won or lost. Here's a quick checklist to confirm your clients are on the latest PayPal Payments for WooCommerce with Pay..."
   }
 ]
